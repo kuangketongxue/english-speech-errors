@@ -999,6 +999,329 @@
           "note": ""
         }
       ]
+    },
+    {
+      "id": "2026-12-13-10",
+      "date": "2026-12-13",
+      "zh": "所谓聪明，是习得，是积累，是可不断成长，甚至是完全没有上限的生意。",
+      "wrong": "Only the smartest learners can grow up continuously and possibly may have no top line.",
+      "correct": "Smartness, in this sense, is learned and accumulated — a business that can keep growing, with no ceiling at all.",
+      "points": [
+        "【单词没掌握好】「没有上限」说成 no top line，直译了「顶线」→ no ceiling / no upper limit",
+        "【单词没掌握好】「习得」accquire、「积累」accumulate 两个词整句没出来",
+        "【语法】Only the smartest learners can… 把「定义聪明」说成了「筛选条件」；中文是「所谓聪明，是……」",
+        "【用词/拼写】生意成长是 grow，不是 grow up（grow up 只指人长大）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "上限／天花板",
+          "wrong": "top line",
+          "correct": "a ceiling / no ceiling",
+          "note": "top line 指财报上的营收总额，不是上限"
+        },
+        {
+          "zh": "习得",
+          "wrong": "（没说）",
+          "correct": "acquired / learned",
+          "note": ""
+        },
+        {
+          "zh": "积累",
+          "wrong": "（没说）",
+          "correct": "accumulated",
+          "note": ""
+        },
+        {
+          "zh": "成长（生意）",
+          "wrong": "grow up",
+          "correct": "grow / scale",
+          "note": "grow up 只用于人长大"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-11",
+      "date": "2026-12-13",
+      "zh": "三层的生意：一、满足温饱；二、能够赚钱；三、温饱之外还有富裕、能够成长，也就是有成长率的生意。",
+      "wrong": "The business can have sport for life... The business can have money, which has more excels to live. The business can Google, have more and more the business to contain person to person.",
+      "correct": "There are three tiers: a business that just covers your living; a business that makes money; and a business that leaves you more than enough and can keep growing — that is, one with a growth rate.",
+      "points": [
+        "【单词没掌握好】「满足温饱」说成 have sport for life → cover your basic living / make ends meet",
+        "【单词没掌握好】「富裕」说成 more excels to live → more than enough / surplus",
+        "【单词没掌握好】「成长率」整句没有 → growth rate",
+        "【语法】The business can have money, which has more excels to live 一句两个谓语，which 从句缺主语"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "满足温饱",
+          "wrong": "have sport for life",
+          "correct": "cover your basic living / make ends meet",
+          "note": "sport 是运动，life support 才是养活自己"
+        },
+        {
+          "zh": "富裕（多出来的）",
+          "wrong": "more excels to live",
+          "correct": "more than enough / surplus",
+          "note": "excess 是多余，不是 excels"
+        },
+        {
+          "zh": "成长率",
+          "wrong": "（没说）",
+          "correct": "growth rate",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-12",
+      "date": "2026-12-13",
+      "zh": "赚不到钱的不叫生意，赚得不够多的都是差生意。",
+      "wrong": "He didn't call George. Money didn't call business and George LIS and G. George little enough is a bad business in the series to meet the gods to me.",
+      "correct": "If it doesn't make money, you don't call it a business; if it doesn't make enough, it's a bad business.",
+      "points": [
+        "【语法】call 后面缺宾语，「不叫生意」要写成 you don't call it a business",
+        "【用词/拼写】「赚得不够多」说成 little enough，意思正好反了 → doesn't make enough",
+        "【语法】in the series to meet the gods 是断裂残片，整句需重建"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "赚得不够多",
+          "wrong": "little enough",
+          "correct": "doesn't make enough",
+          "note": "little enough 是「少得刚好」，语义反了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-13",
+      "date": "2026-12-13",
+      "zh": "以满足温饱为目标的生意谈不上创业，因为这种生意总体上是脆弱的，甚至脆弱无比。",
+      "wrong": "The leave is the business. He didn't call to try out, because the business content, the gentle is delicious, and very delicious, and even very delicious.",
+      "correct": "A business whose only goal is to keep you fed doesn't count as a startup, because such a business is fragile — very fragile, even extremely fragile.",
+      "points": [
+        "【单词没掌握好】「脆弱」三次都说成 delicious（好吃）→ fragile",
+        "【单词没掌握好】「创业」说成 try out / tryout（试一试）→ startup",
+        "【语法】because the business content 后面没有完整从句；「谈不上」= doesn't count as",
+        "【用词/拼写】the gentle is delicious：gentle 是温和，此处想说的应该是 such a business"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "脆弱",
+          "wrong": "delicious",
+          "correct": "fragile",
+          "note": "delicious 是好吃"
+        },
+        {
+          "zh": "创业",
+          "wrong": "try out / tryout",
+          "correct": "startup",
+          "note": "tryout 是试训、试演，不是创业"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-14",
+      "date": "2026-12-13",
+      "zh": "人们很快会发现，绝大多数能够满足温饱的生意，最终被证明为不会长期赚钱。",
+      "wrong": "The major of the business to meet live at last was dimensions, didn't make money long time.",
+      "correct": "People soon find that the vast majority of businesses that only cover your living turn out not to make money in the long run.",
+      "points": [
+        "【用词/拼写】the major of the business → the vast majority of businesses（major 是形容词/专业，不是「大多数」）",
+        "【单词没掌握好】「最终被证明」说成 at last was dimensions → turn out to be",
+        "【单词没掌握好】「长期」说成 long time → in the long run",
+        "【语法】整句缺主谓，dimensions 是残片"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "绝大多数",
+          "wrong": "the major of the business",
+          "correct": "the vast majority of businesses",
+          "note": "major 不是「大多数」"
+        },
+        {
+          "zh": "最终被证明",
+          "wrong": "at last was",
+          "correct": "turn out to be",
+          "note": ""
+        },
+        {
+          "zh": "长期（看）",
+          "wrong": "long time",
+          "correct": "in the long run",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-15",
+      "date": "2026-12-13",
+      "zh": "长期本就很难做到，若长期只能满足温饱又有多大意义呢？不能不断成长的生意谈不上创业。",
+      "wrong": "It had to make it, and if it can live for a long time, what is the meaning? Trying out the concept was not about girl arts content.",
+      "correct": "Surviving the long run is hard enough; and if all that long run buys you is basic living, what is the point? A business that can't keep growing is not a startup.",
+      "points": [
+        "【单词没掌握好】「成长」说成 girl arts → growth（全篇 girls / girl sense 都是 growth 转写）",
+        "【单词没掌握好】「意义」说成 what is the meaning → what is the point",
+        "【语法】It had to make it 缺主语与逻辑，中文是「长期本就很难做到」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "成长（名词）",
+          "wrong": "girl arts / girls",
+          "correct": "growth",
+          "note": ""
+        },
+        {
+          "zh": "有什么意义",
+          "wrong": "what is the meaning",
+          "correct": "what is the point",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-16",
+      "date": "2026-12-13",
+      "zh": "真正的创业者思索的不是怎么赚钱，而是怎么成长；不只怎么成长，更是不断成长、长期成长。",
+      "wrong": "People who really try out think hard about how to grow, how to choose 100 Yuan today, 110 tomorrow, and 121 the next day. And really trying out is thinking how...to not only how to grow, but also to grow up. It takes a long time to grow up.",
+      "correct": "A real founder thinks not about how to make money but about how to grow — and not just how to grow, but how to keep growing over the long run: 100 today, 110 tomorrow, 121 the day after.",
+      "points": [
+        "【语法】「不是 A 而是 B」没建起来 → thinks not about A but about B",
+        "【用词/拼写】to grow up 想说「不断成长」→ keep growing（grow up 是人长大）",
+        "【单词没掌握好】「创业者」说成 people who try out → founder",
+        "【语法】not only how to grow, but also to grow up 两个并列项形式不一致"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "创业者",
+          "wrong": "people who really try out",
+          "correct": "founder",
+          "note": ""
+        },
+        {
+          "zh": "不断成长",
+          "wrong": "grow up",
+          "correct": "keep growing",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-17",
+      "date": "2026-12-13",
+      "zh": "应该只考虑成长，仔细考虑成长。那些天天琢磨如何保持成长率的创业者才是真正的佼佼者。没有成长率的创业公司不值得风险投资进入。",
+      "wrong": "You should only think about the girls, and think about how to increase the growth percentage of the business to really be a winner. It is not the person, the business company is not worth enough to invest in.",
+      "correct": "You should think about growth, and only growth. The founders who obsess daily over how to keep their growth rate up are the ones who actually stand out. A startup without a growth rate isn't worth a venture capitalist's money.",
+      "points": [
+        "【单词没掌握好】「成长率」说成 growth percentage → growth rate（growth percentage 几乎没人这么说）",
+        "【单词没掌握好】「佼佼者」说成 winner → the ones who stand out",
+        "【单词没掌握好】「风险投资」说成 invest / invest in → venture capital / venture capitalist",
+        "【语法】It is not the person, the business company is not worth enough 两个主语、两个谓语挤在一句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "成长率",
+          "wrong": "growth percentage",
+          "correct": "growth rate",
+          "note": ""
+        },
+        {
+          "zh": "佼佼者",
+          "wrong": "winner",
+          "correct": "the ones who stand out / top performers",
+          "note": ""
+        },
+        {
+          "zh": "风险投资",
+          "wrong": "invest",
+          "correct": "venture capital",
+          "note": "投资是 investment，风投是 venture capital"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-18",
+      "date": "2026-12-13",
+      "zh": "如果我在投资过程中对成长率这个最必要且最重要的指标不够苛刻，就只能自己选自己受。研究创业点子时若调用元认知把注意力放到成长率的验证上，哪怕只花一小时，结论质量也可能与国际顶级投行相差无几。",
+      "wrong": "If I didn't have straight enough to the girl sense... can only I have chose. If you can devise the growth thinking companies... you can the quality of your conclusions and have the compounds with the international top investor experiment.",
+      "correct": "If I'm not strict enough about the growth rate when I invest, then whatever I pick, I have to live with. And when you look at a startup idea, if you apply your metacognition and point it at verifying the growth rate — even for just an hour — the quality of your conclusion can be on par with a top investment bank's.",
+      "points": [
+        "【单词没掌握好】「苛刻」说成 straight enough → strict / demanding",
+        "【单词没掌握好】「元认知」整段没出现 → metacognition",
+        "【单词没掌握好】「相差无几」说成 have the compounds → be on par with",
+        "【单词没掌握好】「投行」说成 top investor → investment bank",
+        "【语法】can only I have chose 语序与动词形式都错 → I have to live with what I picked"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "苛刻",
+          "wrong": "straight enough",
+          "correct": "strict / demanding",
+          "note": ""
+        },
+        {
+          "zh": "元认知",
+          "wrong": "（没说）",
+          "correct": "metacognition",
+          "note": ""
+        },
+        {
+          "zh": "验证",
+          "wrong": "experiment",
+          "correct": "verify",
+          "note": ""
+        },
+        {
+          "zh": "相差无几",
+          "wrong": "have the compounds",
+          "correct": "be on par with",
+          "note": ""
+        },
+        {
+          "zh": "投行",
+          "wrong": "top investor",
+          "correct": "investment bank",
+          "note": ""
+        }
+      ]
     }
   ]
 }
