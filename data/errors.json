@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-15",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -1320,6 +1320,726 @@
           "wrong": "top investor",
           "correct": "investment bank",
           "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-01",
+      "date": "2026-12-15",
+      "zh": "对不同人来说，长期的长度区别很可能非常大。",
+      "wrong": "Two different people and long distance very hard describe",
+      "correct": "For different people, the length of the long term can differ enormously.",
+      "points": [
+        "「长期」被译成了 long distance（距离），它是时间概念，应为 the long term / the long run",
+        "「区别非常大」缺动词，应为 differ enormously，不是 very hard describe",
+        "Two different people 只说了「两个人」，中文是「对不同人来说」——对象要加 for"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "长期（时间概念）",
+          "wrong": "long distance",
+          "correct": "the long term / the long run",
+          "note": "distance 是空间距离；长期指时间长度的那个「期」，用 term / run"
+        },
+        {
+          "zh": "区别很大",
+          "wrong": "very hard describe",
+          "correct": "differ enormously / vary greatly",
+          "note": "「区别」是动词 differ / vary，不是「很难描述」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-02",
+      "date": "2026-12-15",
+      "zh": "你越弱，你的长期就越长。",
+      "wrong": "your more long your long",
+      "correct": "The weaker you are, the longer your long term is.",
+      "points": [
+        "「弱」这个词整个丢了，只剩 long，等于只说「越长」没说「谁弱」",
+        "越……越……要用 the + 比较级, the + 比较级 结构",
+        "句尾的 your long 重复且无名词，"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "弱（能力差）",
+          "wrong": "（漏说）",
+          "correct": "weak",
+          "note": "weak 是对应「能力弱」的标准词；缺了它整句失去因果"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-03",
+      "date": "2026-12-15",
+      "zh": "你既然可以通过提高能力来缩短长期的长度。",
+      "wrong": "your long time you can improve to sooner",
+      "correct": "You can shorten the long term by improving your ability.",
+      "points": [
+        "「缩短」用了 sooner，sooner 是「更早」，不是「更短」，应为 shorten",
+        "「提高能力」缺宾语 ability，improve 后面要接被提高的东西",
+        "by + doing 表手段，不能用 to + 形容词"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "缩短（长度）",
+          "wrong": "improve to sooner",
+          "correct": "shorten",
+          "note": "sooner 是时间上「更早」，缩短长度/期限要用 shorten"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-04",
+      "date": "2026-12-15",
+      "zh": "学习使人长寿。",
+      "wrong": "can make person to live alone",
+      "correct": "Learning makes people live longer.",
+      "points": [
+        "「长寿」说成了 live alone（独自生活），意思完全变了",
+        "make 后面接动词原形，不加 to：make sb. do",
+        "person 这里泛指，要用复数 people"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "长寿 / 活得更久",
+          "wrong": "live alone",
+          "correct": "live longer",
+          "note": "alone 是「独自」，longer 才是「更久」——一字之差，意思反了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-05",
+      "date": "2026-12-15",
+      "zh": "越有能力的人，其长期的时间越短。",
+      "wrong": "more the competence and the the deadlines more short",
+      "correct": "The more capable people are, the shorter their long term is.",
+      "points": [
+        "能力这里该用形容词 capable，不说 the competence（名词不能直接跟 more 表程度）",
+        "「长期越短」说的是长期，不是 deadlines（截止日期）",
+        "the the 重复"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "期限 / 长期",
+          "wrong": "deadlines",
+          "correct": "the long term",
+          "note": "deadline 指具体的截止日期，不是抽象的「长期」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-06",
+      "date": "2026-12-15",
+      "zh": "于是在长期过去之后，他们相对于别人有着更长的自由实现（自由时间）。",
+      "wrong": "in the long after the long time ago they will have more more time to the learning",
+      "correct": "So after that long term has passed, they have more free time than others.",
+      "points": [
+        "「自由时间」说成了 time to the learning（用来学习的时间），意思反了",
+        "「相对于别人」整块丢了，比较必须有 than others",
+        "after the long time ago 是中式拼接，after that long term has passed 才是完整从句",
+        "more more 重复"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "自由时间",
+          "wrong": "time to the learning",
+          "correct": "free time",
+          "note": "自由 = free；说成「用来学习的时间」正好把原意丢掉"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-07",
+      "date": "2026-12-15",
+      "zh": "何止是长寿，分明是学习使人拥有更高质量的长寿。",
+      "wrong": "Make person to have the huge quickly to live alone",
+      "correct": "It is more than longevity: learning gives people a longer life of higher quality.",
+      "points": [
+        "「何止」这一层递进完全没说出来，需要 more than / not just",
+        "「质量」用了 huge quickly，两个词都不对",
+        "make 后面不加 to"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "何止 / 不只是",
+          "wrong": "（漏说）",
+          "correct": "more than / not just",
+          "note": "这是全段的转折点，缺了它后面「更高质量」就没有落点"
+        },
+        {
+          "zh": "质量",
+          "wrong": "huge quickly",
+          "correct": "quality",
+          "note": "huge 是体积大，quickly 是速度快，都与「质量」无关"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-08",
+      "date": "2026-12-15",
+      "zh": "在一定程度上，策略可以弥补能力上的不足。",
+      "wrong": "in this way the state can make up for the loss the capital of competence",
+      "correct": "To some extent, strategy can make up for a lack of ability.",
+      "points": [
+        "「在一定程度上」是固定说法，不用 in this way / the state",
+        "「不足」用了 loss（损失），应为 a lack of（缺乏）",
+        "「策略」整句没出现，主语成了 state"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "在一定程度上",
+          "wrong": "in this way the state",
+          "correct": "to some extent",
+          "note": "state 是「状态/国家」，与「程度」无关"
+        },
+        {
+          "zh": "不足 / 缺乏",
+          "wrong": "loss",
+          "correct": "a lack of",
+          "note": "loss 是已经失去的东西，lack 才是「不够」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-09",
+      "date": "2026-12-15",
+      "zh": "投资最重要的秘密之一在于，你最好有除投资之外的稳定收入来源。",
+      "wrong": "The advice the most important skill of investment is you have the exercise SP enclose s s sauce CI investment",
+      "correct": "One of the most important secrets of investing is that you had better have a stable source of income outside of investing.",
+      "points": [
+        "「秘密」说成 advice / skill，都不是 secret",
+        "「之一」丢了，One of the most important…",
+        "「稳定收入来源」整块没说出来，只剩一串音近词",
+        "「除投资之外」要 outside of investing"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "秘密",
+          "wrong": "advice / skill",
+          "correct": "secret",
+          "note": "这是一句「揭示内情」的话，secret 才能承接后半句"
+        },
+        {
+          "zh": "稳定收入来源",
+          "wrong": "（漏说）",
+          "correct": "a stable source of income",
+          "note": "source of income 是「收入来源」的固定搭配"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-10",
+      "date": "2026-12-15",
+      "zh": "对能力越强的人来说，长期越短。",
+      "wrong": "In short more strong capital the per for the person, the more time make short",
+      "correct": "The more capable you are, the shorter the long term is.",
+      "points": [
+        "「能力」又用了 capital（资本），能力的词形要固定为 ability / capable",
+        "In short 是「简言之」，不是「对……来说」",
+        "the more time make short 语序错，比较级结构要 the shorter"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "能力",
+          "wrong": "capital",
+          "correct": "ability / capable",
+          "note": "capital 是「资本/本金」，这段里两者是不同概念，不能混"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-11",
+      "date": "2026-12-15",
+      "zh": "对能使用正确策略的人来说，长期更短；越有能力在投资之外赚钱的人来说，长期更短。",
+      "wrong": "to can use critical cycles, the more time can short can more short, and have the capital to invest to make money exercise investment",
+      "correct": "For those who can use the right strategy, the long term is even shorter; and the more able you are to earn money outside of investing, the shorter it is.",
+      "points": [
+        "「策略」用了 critical cycles（关键周期），词义不对",
+        "even shorter 才表达「更短」，can short can more short 不成句",
+        "to can use 语法错，情态动词后不能加 to",
+        "「投资之外赚钱」说成了 invest to make money，方向反了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "策略",
+          "wrong": "critical cycles",
+          "correct": "strategy",
+          "note": "cycle 是周期，strategy 才是策略"
+        },
+        {
+          "zh": "在投资之外赚钱",
+          "wrong": "invest to make money",
+          "correct": "earn money outside of investing",
+          "note": "原意强调「投资以外」，说法必须带 outside"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-12",
+      "date": "2026-12-15",
+      "zh": "能让你投资翻倍的时间，相当于中期。",
+      "wrong": "the time to double your invest rather than the the source",
+      "correct": "The time it takes to double your investment is the medium term.",
+      "points": [
+        "「相当于」用了 rather than（而不是），把等同说成了对立",
+        "「中期」没说出来，source 不是 medium term",
+        "invest 是动词，名词要用 investment"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "相当于 / 等于",
+          "wrong": "rather than",
+          "correct": "is equivalent to / amounts to",
+          "note": "rather than 是「而不是」，正好把原意反过来了"
+        },
+        {
+          "zh": "中期",
+          "wrong": "source",
+          "correct": "the medium term",
+          "note": "中期/长期成对出现，the medium term / the long term"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-13",
+      "date": "2026-12-15",
+      "zh": "能让你投资翻倍再翻倍的时间，相当于长期。",
+      "wrong": "seconds to the time to double and double your invest in make rather than long time",
+      "correct": "The time it takes to double your investment and double it again is the long term.",
+      "points": [
+        "double and double 结构对了，但缺 it again，听起来像一次翻倍",
+        "「长期」用了 long time（很长一段时间），术语应为 the long term",
+        "rather than 又出现了，仍是「相当于」说反"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "长期（术语）",
+          "wrong": "long time",
+          "correct": "the long term",
+          "note": "long time 是口语「好久」，这一段是术语，必须用 the long term 并保持前后一致"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-14",
+      "date": "2026-12-15",
+      "zh": "年轻的时候有太多事后可能觉得没有必要的花费、欲望和需求，这使长期感觉上更难熬。",
+      "wrong": "In in young have many and after which after have not necessary to make money with the and increase this make the long time feel more in",
+      "correct": "When you are young, there is too much spending and too many desires and needs that later seem unnecessary, and this makes the long term feel harder to endure.",
+      "points": [
+        "「花费 / 欲望 / 需求」三个具体名词全部丢失，只剩 many",
+        "「难熬」说成 feel more in，缺 endure / hard to bear",
+        "In in young 语法错，状语从句用 When you are young",
+        "「事后觉得没有必要」是定语从句，要用 that later seem unnecessary"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "欲望 / 需求",
+          "wrong": "（漏说）",
+          "correct": "desires / needs",
+          "note": "这一串并列名词是句子的主体，省略后句子只剩「有很多」"
+        },
+        {
+          "zh": "难熬",
+          "wrong": "feel more in",
+          "correct": "hard to endure / hard to sit through",
+          "note": "endure 是「忍受」，正是「难熬」的核心动词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-15",
+      "date": "2026-12-15",
+      "zh": "可问题在于，这只是感受，不是事实，除非你自己选择把那感受活成事实。",
+      "wrong": "The problem is it was the as fast, unless you may you unless you choose to make the field become the fast",
+      "correct": "But the problem is that this is only a feeling, not a fact — unless you choose to live that feeling as a fact.",
+      "points": [
+        "「感受」用了 fast（快），「事实」用了 field（领域），两个关键词都错了",
+        "a feeling, not a fact 这一对立结构没建立起来",
+        "was the as fast 缺名词，is 时态也应为 is",
+        "「把那感受活成事实」要用 live sth. as sth."
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "感受",
+          "wrong": "fast",
+          "correct": "a feeling",
+          "note": "feeling 与 fast 音近但意义无关，这是全段逻辑的关键词"
+        },
+        {
+          "zh": "事实",
+          "wrong": "field",
+          "correct": "a fact",
+          "note": "fact 与 field 音近，但 feeling vs fact 是这句的整个骨架"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-16",
+      "date": "2026-12-15",
+      "zh": "更重要的是，越是在年轻的时候，投资所需要的特定思考能力越差，以至于那个长期在感觉上更长。",
+      "wrong": "most important more in when most in the in the young, the more invest your thinking is more hard so that the long time feel long",
+      "correct": "More importantly, the younger you are, the poorer the specific thinking ability that investing requires, so that the long term feels even longer.",
+      "points": [
+        "「差」用了 more hard（更难），这里指能力「弱/差」，应为 poorer / weaker",
+        "「特定思考能力」没说出来，只有 your thinking",
+        "「感觉上更长」是 feels even longer，不是 feel long",
+        "Most important 应为 More importantly（副词作状语）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "（能力）差 / 弱",
+          "wrong": "more hard",
+          "correct": "poorer / weaker",
+          "note": "hard 是「困难」，形容能力不足要用 poor / weak"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-17",
+      "date": "2026-12-15",
+      "zh": "还好，投资所需要的特定思考能力是可以逐步习得的，也是可以逐步增强的。",
+      "wrong": "whatever but however the invest to thinking can learn",
+      "correct": "Fortunately, the specific thinking ability that investing requires can be gradually acquired and gradually strengthened.",
+      "points": [
+        "「还好」用了 whatever / however，都不是「幸好」",
+        "can learn 缺被动：能力是被习得的，can be acquired",
+        "「逐步增强」整块丢了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "还好 / 幸好",
+          "wrong": "whatever / however",
+          "correct": "fortunately / thankfully",
+          "note": "这是全段从「绝望」转「希望」的转折词，不能含糊"
+        },
+        {
+          "zh": "习得",
+          "wrong": "learn",
+          "correct": "be acquired",
+          "note": "acquire 强调「逐步获得一种能力」，比 learn 更贴合这里的「习得」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-18",
+      "date": "2026-12-15",
+      "zh": "我想讨论一下课后口语练习的随机分组方式。",
+      "wrong": "I wanted to discuss the a pathway to the practical speak after class",
+      "correct": "I'd like to discuss the way we randomly group students for after-class speaking practice.",
+      "points": [
+        "「方式」用了 pathway（路径），这里指做法，应为 the way / the approach",
+        "「随机」整块丢失，randomly 是关键限定词",
+        "「口语练习」说成 practical speak，应为 speaking practice",
+        "the a 冠词重复"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "方式 / 做法",
+          "wrong": "pathway",
+          "correct": "the way / the approach",
+          "note": "pathway 是具体的「路径/通道」，抽象做法用 way / approach"
+        },
+        {
+          "zh": "随机",
+          "wrong": "（漏说）",
+          "correct": "randomly",
+          "note": "漏掉 random 后，整段建议就失去针对性——你反对的正是「随机」"
+        },
+        {
+          "zh": "口语练习",
+          "wrong": "practical speak",
+          "correct": "speaking practice",
+          "note": "speak 是动词，名词短语用 speaking practice"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-19",
+      "date": "2026-12-15",
+      "zh": "我理解您这种方法的初衷。",
+      "wrong": "I understand the ways and to whether I want I understand the you aim to the used way",
+      "correct": "I understand the intention behind your approach.",
+      "points": [
+        "「初衷」用了 aim to，aim 是「目标」，初衷更贴 intention behind",
+        "the used way 不是「这种方法」，应为 your approach",
+        "句中两处 I understand 与 whether I want 都是口述时的自我重复，未成句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "初衷",
+          "wrong": "aim to the used way",
+          "correct": "the intention behind your approach",
+          "note": "intention behind sth. 才是「做这件事的本意」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-20",
+      "date": "2026-12-15",
+      "zh": "但是我认为可能会导致分组的不均衡。",
+      "wrong": "I think it's possible to make the divide on on",
+      "correct": "But I think it may lead to an imbalance in the groups, that is, …",
+      "points": [
+        "「不均衡」用了 divide（分开），缺 imbalance 这一核心概念",
+        "「导致」用 lead to，不是 make",
+        "possible to make 后面缺宾语，句子没有落点"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "不均衡",
+          "wrong": "divide",
+          "correct": "imbalance / uneven",
+          "note": "divide 只表示「分开」，此处的批评点是「分得不均」，必须说 imbalance"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-21",
+      "date": "2026-12-15",
+      "zh": "也就是说一个同学掌握了交谈的主导权，而另一个同学很难跟得上。",
+      "wrong": "which a student to dimension the thinking and the others have harder to catch up",
+      "correct": "that is, one student takes the lead in the conversation while the other finds it hard to keep up.",
+      "points": [
+        "「主导权」用了 dimension the thinking，完全不对，应为 take the lead / dominate",
+        "「很难」用了 harder（比较级），这里没有比较对象，应为 finds it hard",
+        "「也就是说」是 that is，不是 which",
+        "catch up 这个词用对了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "掌握主导权",
+          "wrong": "dimension the thinking",
+          "correct": "take the lead / dominate",
+          "note": "lead 才是「主动权」，dimension 是「维度」"
+        },
+        {
+          "zh": "很难（做某事）",
+          "wrong": "have harder to",
+          "correct": "find it hard to",
+          "note": "无比较对象时不能用比较级；find it hard to do 是固定结构"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-22",
+      "date": "2026-12-15",
+      "zh": "为了打消这些顾虑，我建议考虑不同的分组方法。",
+      "wrong": "in order to soft the proper problems. I understand to use how a difference different ways to divide",
+      "correct": "To address these concerns, I'd suggest considering a different way of grouping.",
+      "points": [
+        "「顾虑」用了 problems，顾虑是担忧，应为 concerns",
+        "「打消」用了 soft（软化），应为 address / dispel / put to rest",
+        "「我建议」用了 I understand（我理解），建议是 I suggest——这一处把立场说反了",
+        "a difference different 重复"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "顾虑 / 担忧",
+          "wrong": "problems",
+          "correct": "concerns",
+          "note": "problem 是已发生的问题，concern 是尚未发生的担心"
+        },
+        {
+          "zh": "打消",
+          "wrong": "soft",
+          "correct": "address / dispel",
+          "note": "soft 只表示「变软」，与「消除顾虑」不是一回事"
+        },
+        {
+          "zh": "建议（动词）",
+          "wrong": "I understand",
+          "correct": "I suggest / I'd recommend",
+          "note": "这里是提对策，不是表达理解；一词之争决定了整段的立场"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-23",
+      "date": "2026-12-15",
+      "zh": "您可以把语言水平相近的同学安排在一起，或者每两周交换一次组员。",
+      "wrong": "you can apart, so likely weights together or 20 or experience twenties every two weeks",
+      "correct": "You could put students with a similar language level in the same group, or swap group members every two weeks.",
+      "points": [
+        "「安排在一起」用了 apart（分开）——意思完全反了",
+        "「语言水平相近」整块丢失，similar level 是这句的限定条件",
+        "「交换组员」用了 weights / twenties，应为 swap members",
+        "every two weeks 用对了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "安排在一起",
+          "wrong": "apart",
+          "correct": "together / in the same group",
+          "note": "apart 是「分开」，与 together 正相反——这是今天最危险的一处反转"
+        },
+        {
+          "zh": "交换",
+          "wrong": "weights / twenties",
+          "correct": "swap / rotate",
+          "note": "swap 是「互换」，rotate 是「轮换」，都贴合「交换组员」"
+        },
+        {
+          "zh": "语言水平",
+          "wrong": "（漏说）",
+          "correct": "language level / proficiency",
+          "note": "限定条件丢了，建议就变成「随便分在一起」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-24",
+      "date": "2026-12-15",
+      "zh": "这样，学生就能从多样化的互动中受益，并且更积极地参与进来。",
+      "wrong": "this student can have benefit from this and invited to in tools",
+      "correct": "That way, students can benefit from more diverse interaction and take part more actively.",
+      "points": [
+        "benefit 是动词，不能 have benefit from",
+        "「多样化的互动」整块丢失",
+        "「参与」用了 invited to（被邀请），应为 take part / participate",
+        "「更积极」没有译出，more actively 是这句的重点"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "参与",
+          "wrong": "invited to",
+          "correct": "take part / participate",
+          "note": "invited 是「被邀请」，被动语态削弱了「学生主动参与」的原意"
+        },
+        {
+          "zh": "更积极",
+          "wrong": "（漏说）",
+          "correct": "more actively",
+          "note": "建议的收益点就在「更积极」，漏了就只剩「受益」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-25",
+      "date": "2026-12-15",
+      "zh": "感谢您考虑我的建议。相信这些调整会提高口语练习的效果。",
+      "wrong": "a critically thank you, you consider my advice believe this address will improve the improve the. Achievements",
+      "correct": "Thank you for considering my suggestion. I believe these adjustments will improve the effectiveness of the speaking practice.",
+      "points": [
+        "「调整」用了 address（地址/演讲），应为 adjustments / changes",
+        "「效果」用了 achievements（成就），应为 effectiveness / results",
+        "Thank you for considering… 是固定句式，不用 a critically thank you",
+        "improve the 后面缺宾语，句子悬空"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "调整",
+          "wrong": "address",
+          "correct": "adjustments / changes",
+          "note": "address 是「地址」或「致辞」，与「调整」无关"
+        },
+        {
+          "zh": "效果",
+          "wrong": "achievements",
+          "correct": "effectiveness / results",
+          "note": "achievement 是「取得的成就」，effectiveness 才是「做得好不好」"
         }
       ]
     }
