@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -2040,6 +2040,489 @@
           "wrong": "achievements",
           "correct": "effectiveness / results",
           "note": "achievement 是「取得的成就」，effectiveness 才是「做得好不好」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-01",
+      "date": "2026-12-16",
+      "zh": "到了一定年纪就摆脱不了金钱的束缚与限制",
+      "wrong": "And grow up and can not get rid of the stress and stock of money.",
+      "correct": "By a certain age you can't shake off the grip and limits of money.",
+      "points": [
+        "「束缚」用了 stress（压力）与 stock（股票/库存），都不是「束缚」",
+        "「限制」也没译出，limits 缺位",
+        "get rid of 用对了，但宾语要换成能承接「束缚」的词"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "束缚",
+          "wrong": "stress / stock",
+          "correct": "the grip (of money) / be tied down by",
+          "note": "stress 是心理压力，stock 是股票；「被钱绑住」用 grip / tied down"
+        },
+        {
+          "zh": "限制",
+          "wrong": "（漏说）",
+          "correct": "limits / constraints",
+          "note": "与「束缚」并列，缺一半意思就弱了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-02",
+      "date": "2026-12-16",
+      "zh": "都是到了不得已的时候才开始重视挣钱",
+      "wrong": "All have to rising in the morning, we had not to.",
+      "correct": "Everyone starts taking earning money seriously only when they have no choice.",
+      "points": [
+        "「不得已」整块丢了，只剩 have to（不得不），而且句尾 we had not to 语义不明",
+        "「才开始」这一「为时已晚」的转折没说出来",
+        "rising in the morning 与这句无关，是把上一句的起床画面串进来了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "不得已",
+          "wrong": "have to（弱化）",
+          "correct": "have no choice / be forced to",
+          "note": "「不得已」含「没得选」的被动感，比 have to 更重"
+        },
+        {
+          "zh": "重视",
+          "wrong": "（用 rising 顶替）",
+          "correct": "take ... seriously / value",
+          "note": "这是全段的核心动作词，全段共出现 4 次，必须固定一个说法"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-03",
+      "date": "2026-12-16",
+      "zh": "那么惨淡的结局其实从一开始就注定了",
+      "wrong": "And the critical distance is the distance and magic of person have no idea, unless the long time can make all the journey of the hundred and credit have two together.",
+      "correct": "That bleak ending is in fact settled from the very beginning.",
+      "points": [
+        "「危机」说成了 critical distance（紧急距离），名词应为 crisis",
+        "「惨淡的结局」用了 distance / journey，应为 a bleak ending",
+        "「注定」用了 have two together，应为 be settled / destined",
+        "整句被拆成一串并列名词，没有主谓"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "危机",
+          "wrong": "critical distance",
+          "correct": "crisis",
+          "note": "critical 是形容词「危急的」，名词是 crisis"
+        },
+        {
+          "zh": "注定",
+          "wrong": "have two together",
+          "correct": "be settled / be destined from the start",
+          "note": "「从一开始就注定」是这句的骨架"
+        },
+        {
+          "zh": "惨淡的（结局）",
+          "wrong": "（漏说）",
+          "correct": "bleak / grim",
+          "note": "bleak 专配 ending / prospect，是地道搭配"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-04",
+      "date": "2026-12-16",
+      "zh": "最令人气愤的是，在已经没有机会的时候，切肤之痛在于还不知道是怎么回事，就发现自己已经输了",
+      "wrong": "Moreover, it to most delight, have no idea the pen is have what, how is it, and find themselves could not win.",
+      "correct": "What is most infuriating is that, when the chance is already gone, the sharpest pain is finding yourself beaten before you even understand what happened.",
+      "points": [
+        "「气愤」用了 delight（高兴），情感正好相反",
+        "「切肤之痛」整块丢失",
+        "「还不知道是怎么回事」用了 the pen is have what，完全不成句",
+        "「已经输了」用 could not win（赢不了），弱化了「已经输掉」的既成事实"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "令人气愤",
+          "wrong": "delight",
+          "correct": "infuriating",
+          "note": "delight 是「愉悦」，用在这里情感反转，读者会读成反讽"
+        },
+        {
+          "zh": "切肤之痛",
+          "wrong": "（漏说）",
+          "correct": "the sharpest pain / a pain you feel on your skin",
+          "note": "这是全段情绪的顶点"
+        },
+        {
+          "zh": "输了",
+          "wrong": "could not win",
+          "correct": "have already lost",
+          "note": "「已经输了」是完成态，不是「赢不了」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-05",
+      "date": "2026-12-16",
+      "zh": "所以从策略上来看，在起点的时候认真思考金钱、重视金钱，才是实际上的优势策略",
+      "wrong": "Therefore, from stage in young is to resign the money, and storage money is the wonderful strength.",
+      "correct": "So, strategically, thinking hard about money and taking it seriously at the starting line is in fact the dominant strategy.",
+      "points": [
+        "「策略」用 stage，错了词性也错了概念",
+        "「重视」用了 resign（辞职）与 storage（储存），两个都不是「重视」",
+        "「优势策略」用了 wonderful strength（精彩的力量），术语应为 the dominant strategy",
+        "from stage in young 不成结构，状语是 at the starting line"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "策略",
+          "wrong": "stage",
+          "correct": "strategy",
+          "note": "stage 是「阶段」；strategically 作状语更顺"
+        },
+        {
+          "zh": "重视",
+          "wrong": "resign / storage",
+          "correct": "take ... seriously / value",
+          "note": "resign 是「辞职」，storage 是「储存」，都与「重视」无关"
+        },
+        {
+          "zh": "优势策略",
+          "wrong": "wonderful strength",
+          "correct": "the dominant strategy",
+          "note": "博弈论固定术语，dominant strategy"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-06",
+      "date": "2026-12-16",
+      "zh": "你每天花多长时间去想钱、想赚钱？",
+      "wrong": "How long do you spend to make money?",
+      "correct": "How much time do you spend each day thinking about money and about earning it?",
+      "points": [
+        "spend 后面接 doing，不接 to do",
+        "「想」这个动词整个丢了，句子变成「你花多长时间去赚钱」，意思跑偏",
+        "「每天」each day 没译"
+      ],
+      "tags": [
+        "语法",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "花时间想",
+          "wrong": "spend to make",
+          "correct": "spend time thinking about",
+          "note": "spend time doing sth. 是固定结构；漏掉 thinking 就变成「花时间赚钱」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-07",
+      "date": "2026-12-16",
+      "zh": "我天天想怎么赚钱，每时每刻都在想，早上起来都在想，坐在马桶上也在琢磨",
+      "wrong": "I get up and think, seeing the struggle of things.",
+      "correct": "I think about it every moment — when I get up in the morning, even sitting on the toilet.",
+      "points": [
+        "「坐在马桶上」整块丢失，换成了 seeing the struggle of things，与原意无关",
+        "「琢磨」没用对词，struggle 是「挣扎」，不是「琢磨」",
+        "「每时每刻」every moment / every second 要保留，这是排比的节奏"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "琢磨",
+          "wrong": "seeing the struggle",
+          "correct": "think hard about / mull over",
+          "note": "「琢磨」是反复动脑，mull over 最贴"
+        },
+        {
+          "zh": "坐在马桶上",
+          "wrong": "（漏说）",
+          "correct": "sitting on the toilet",
+          "note": "这是原文最生动的细节，丢了整段就失去生活感"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-08",
+      "date": "2026-12-16",
+      "zh": "大多数人都想赚钱，却不愿意琢磨如何赚钱",
+      "wrong": "Many people think about how to make money, but they don't have an idea of how to do it.",
+      "correct": "Most people want to make money but are unwilling to think hard about how.",
+      "points": [
+        "「不愿意」用了 don't have an idea（没想法），把「不肯」说成「不会」",
+        "「琢磨」又丢了"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "不愿意",
+          "wrong": "don't have an idea",
+          "correct": "be unwilling to",
+          "note": "「不肯」是态度问题，「不会」是能力问题，这一处把批评的锋芒说没了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-09",
+      "date": "2026-12-16",
+      "zh": "难道老天爷会专门给你下一场金雨吗？",
+      "wrong": "God will not give you a gold tree, nor is there a magic person.",
+      "correct": "Do you really think God is going to rain gold down on you specifically?",
+      "points": [
+        "反问句被降级成陈述句，语气全失（难道……吗 是修辞核心）",
+        "「金雨」用了 gold tree（金树），应为 a rain of gold",
+        "「专门给你」specifically for you 没译"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "金雨",
+          "wrong": "gold tree",
+          "correct": "a rain of gold / a shower of gold",
+          "note": "rain down gold 是英语里现成的说法"
+        },
+        {
+          "zh": "专门给你",
+          "wrong": "（漏说）",
+          "correct": "specifically for you / on you personally",
+          "note": "反问的攻击性来自「专给你」三个字"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-10",
+      "date": "2026-12-16",
+      "zh": "那些在起点不在乎金钱、在终点却在乎金钱的人，由于在琢磨如何赚钱上花费的时间和精力相对较少，他们的赚钱能力可能更差",
+      "wrong": "Whether you have a lot or little money, everyone is just thinking about what money is. How to pay it?",
+      "correct": "Those who don't care about money at the starting line but do at the finish line spend relatively little time and energy on working out how to earn, so their ability to earn is probably weaker.",
+      "points": [
+        "「起点/终点」这组对照整块丢失——它是全段的结构骨架，两个人群靠它区分",
+        "「时间和精力相对较少」没译，因果链断了",
+        "原句是一句完整的因果句，说成了两句无主语的问句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "起点 / 终点",
+          "wrong": "（漏说）",
+          "correct": "the starting line / the finish line",
+          "note": "全段三处对照都靠这一对词，属结构性词汇，必须先定下来"
+        },
+        {
+          "zh": "花费时间精力",
+          "wrong": "（漏说）",
+          "correct": "spend time and energy on",
+          "note": "这是「为什么能力更差」的唯一解释，不能省"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-11",
+      "date": "2026-12-16",
+      "zh": "他们有很大概率在终局到来时没赚到多少钱，却很在乎金钱，整一个「惨」字了得",
+      "wrong": "Is it that money makes it hard to maintain their real life and real friends to earn money, or that having no fashion to recognize the person is the most useful?",
+      "correct": "There is a good chance that when the end comes they have made little money yet care about it a great deal — which is one miserable word: bleak.",
+      "points": [
+        "「很大概率」there is a good chance 完全没用上，误用成选择疑问句",
+        "「整一个惨字了得」这层自嘲语气丢失",
+        "real life and real friends 与原意无关，是把别处的词串进来了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "有很大概率",
+          "wrong": "（误作选择疑问句）",
+          "correct": "there is a good chance that",
+          "note": "这是全段的判断句句式，说成疑问句就把结论说没了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-12",
+      "date": "2026-12-16",
+      "zh": "对这种人来说，是否在乎金钱很能影响他们的幸福感",
+      "wrong": "or that having no fashion to recognize the person is the most useful?",
+      "correct": "For such people, how much they care about money bears heavily on how happy they are.",
+      "points": [
+        "「幸福感」整块丢失（用了 fashion / useful，都与幸福无关）",
+        "「很能影响」用了 is the most useful（最有用），把「影响大小」说成「有用程度」",
+        "「是否在乎」how much they care 是程度表达，不是是非问句"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "幸福感",
+          "wrong": "fashion / useful",
+          "correct": "happiness / sense of well-being",
+          "note": "well-being 是最贴「幸福感」的词"
+        },
+        {
+          "zh": "很能影响",
+          "wrong": "is the most useful",
+          "correct": "bear heavily on / have a strong effect on",
+          "note": "「影响」是作用力，「有用」是价值判断，两回事"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-13",
+      "date": "2026-12-16",
+      "zh": "我不主张年轻人不重视赚钱的能力，从一开始就最重视金钱可能是更划算的策略",
+      "wrong": "I didn't want to make the teenager have no ability to earn money from study, as earning money is the more convenient stage.",
+      "correct": "I'm not arguing that young people should discount the ability to earn money; valuing money above all from the very start may be the better deal.",
+      "points": [
+        "双重否定译错：原文是「不主张（不重视）」，等于主张重视；说成 didn't want to make them have no ability，逻辑塌了",
+        "「划算」用了 convenient（方便），应为 worthwhile / the better deal",
+        "teenager 单数泛指不对，用 young people"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "划算",
+          "wrong": "convenient",
+          "correct": "worthwhile / the better deal",
+          "note": "convenient 是「方便」，划算讲的是「得失比」"
+        },
+        {
+          "zh": "不主张",
+          "wrong": "didn't want to make",
+          "correct": "I'm not arguing that ...",
+          "note": "「不主张」= 我不认为应该，不是「我不想让他们变成」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-14",
+      "date": "2026-12-16",
+      "zh": "到最后若你真的赚了很多钱，你其实是没有办法依然在乎金钱的",
+      "wrong": "At last, if you can earn more money, you have no idea how important money is.",
+      "correct": "In the end, if you really do make a lot of money, you actually have no way to still care about money.",
+      "points": [
+        "「没有办法依然在乎」说成了 you have no idea how important money is——把「不再在乎」说成「不懂它多重要」，意思正好反了",
+        "「真的赚了很多钱」要用 really do make a lot，not can earn more（能赚更多 ≠ 已经赚到很多）",
+        "At last 是「终于」，此处应为 In the end"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "没有办法依然在乎",
+          "wrong": "you have no idea how important",
+          "correct": "have no way to still care about",
+          "note": "这是全段最漂亮的一处反转，反了就等于把结论说反"
+        },
+        {
+          "zh": "到最后",
+          "wrong": "At last",
+          "correct": "In the end / By the end",
+          "note": "at last 是「终于等到」，in the end 是「到头来」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-15",
+      "date": "2026-12-16",
+      "zh": "你很可能会变成更有理想、更有抱负、更有情怀、更有格调的人",
+      "wrong": "it is possible for you to become more energetic, more confident, have better relations, and be more elegant.",
+      "correct": "you are very likely to become someone with more ideals, more ambition, more warmth of feeling, and more class.",
+      "points": [
+        "四个并列形容词只对上了一个：elegant 约等于「格调」，理想 / 抱负 / 情怀全丢",
+        "energetic、confident、better relations 是原文没有的信息（加了原文没有的内容）",
+        "「很可能」是 very likely，不是 it is possible（只是「有可能」）"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "理想",
+          "wrong": "energetic",
+          "correct": "ideals",
+          "note": "ideals 是「理想」，energetic 是「有精力」"
+        },
+        {
+          "zh": "抱负",
+          "wrong": "confident",
+          "correct": "ambition",
+          "note": "ambition 才是「抱负」"
+        },
+        {
+          "zh": "情怀",
+          "wrong": "better relations",
+          "correct": "warmth of feeling / a certain sensibility",
+          "note": "「情怀」英文没有单词等价，warmth of feeling 是最贴的意译"
+        },
+        {
+          "zh": "格调",
+          "wrong": "elegant（勉强）",
+          "correct": "class / style",
+          "note": "elegant 是「优雅」，「格调」作名词用 class"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-16",
+      "date": "2026-12-16",
+      "zh": "所以在起点重视金钱，比在起点不重视金钱更划算，到终点时痛苦更少",
+      "wrong": "In the study line, earning money is more convenient and less painful than not exchanging it for money in study life.",
+      "correct": "So valuing money at the starting line is a better deal than not valuing it there, and it leaves you with less pain at the finish line.",
+      "points": [
+        "「起点/终点」对照又丢了，换成了 study line / study life（原文没有「学习」这层意思）",
+        "「划算」又用了 convenient",
+        "less painful 用对了，但「到终点时」这层时间限定没译"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "划算",
+          "wrong": "convenient",
+          "correct": "a better deal / worthwhile",
+          "note": "同段第二次错在同一个词——这是今天最该背下来的一个"
         }
       ]
     }
