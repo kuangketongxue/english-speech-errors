@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -2523,6 +2523,654 @@
           "wrong": "convenient",
           "correct": "a better deal / worthwhile",
           "note": "同段第二次错在同一个词——这是今天最该背下来的一个"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-01",
+      "date": "2026-12-17",
+      "zh": "过去未来的我究竟是谁，取决于我今天做了什么，过去做了什么",
+      "wrong": "What will be, who was what in the future, began is the first. By I do today, I do in the past.",
+      "correct": "Who the me of the past and the me of the future really is depends on what I do today and what I did in the past.",
+      "points": [
+        "「取决于」说成 began is the first（开头/第一），应为 depends on",
+        "「过去未来的我」拆成 what will be, who was what in the future，主语从句没搭起来，应为 the me of the past and the future",
+        "By I do today 介词 by 后不能直接跟主谓；「过去做了什么」应为 what I did in the past（did，不是 do）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "取决于",
+          "wrong": "began is the first",
+          "correct": "depends on",
+          "note": "began 是 begin 的过去式，is the first 是「排第一」，都不是「取决于」"
+        },
+        {
+          "zh": "过去未来的我",
+          "wrong": "what will be, who was what in the future",
+          "correct": "the me of the past and the future",
+          "note": "「我」作名词用 the me；past/future 都要有"
+        },
+        {
+          "zh": "究竟是谁",
+          "wrong": "who was what",
+          "correct": "who ... really is",
+          "note": "「究竟」用 really / exactly 加强，不是 was what"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-02",
+      "date": "2026-12-17",
+      "zh": "换言之，我并不是一个固定的、一成不变的存在，因此琢磨我是谁很可能完全是徒劳的",
+      "wrong": "In particulars, it is not a sc and a change. Therefore, to design who is my is possible a stupid what,",
+      "correct": "In other words, I am not a fixed, unchanging being, so pondering who I am is very likely completely futile.",
+      "points": [
+        "「换言之」说成 In particulars（in particular 是「尤其」），应为 in other words",
+        "「固定的、一成不变的」塌成 a sc and a change，不成词；固定=fixed，一成不变=unchanging，存在(名词)=being",
+        "「琢磨」用了 design（设计），应为 ponder / mull over",
+        "「徒劳的」说成 a stupid what（占位词），应为 futile / in vain",
+        "who is my 宾语从句应为 who I am；is possible a stupid what 不是句子，应为 is very likely ..."
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "换言之",
+          "wrong": "In particulars",
+          "correct": "In other words",
+          "note": "in particular 是「尤其」，差一个词意思就跑偏"
+        },
+        {
+          "zh": "固定的",
+          "wrong": "a sc and a change",
+          "correct": "fixed",
+          "note": "「固定」= fixed，音近残片不成词"
+        },
+        {
+          "zh": "一成不变",
+          "wrong": "a change",
+          "correct": "unchanging / immutable",
+          "note": "change 是「变化」，前面要加否定才成立，不如直接用 unchanging"
+        },
+        {
+          "zh": "存在",
+          "wrong": "a sc",
+          "correct": "a being / existence",
+          "note": "作名词的「存在」是 a being"
+        },
+        {
+          "zh": "琢磨",
+          "wrong": "to design",
+          "correct": "to ponder / to mull over",
+          "note": "design 是「设计」，不是「反复琢磨」"
+        },
+        {
+          "zh": "徒劳的",
+          "wrong": "a stupid what",
+          "correct": "futile / in vain",
+          "note": "「徒劳」= futile；stupid 是「愚蠢」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-03",
+      "date": "2026-12-17",
+      "zh": "什么更重要，什么最重要",
+      "wrong": "who is the more important, what is the most important.",
+      "correct": "What is more important, and what is the most important?",
+      "points": [
+        "问的是「什么」不是「谁」→ what，不是 who",
+        "比较级 more important 前不加 the；最高级前才加 the",
+        "两个问句要各自成句，不能逗号连成一句"
+      ],
+      "tags": [
+        "语法"
+      ],
+      "words": []
+    },
+    {
+      "id": "2026-12-17-04",
+      "date": "2026-12-17",
+      "zh": "托福考试考的不是单词量，而是通过基础词汇揣摩上下文逻辑的能力",
+      "wrong": "To extend the tofu is not begin the political. The number of 单词 and cost is past, is by t.The basic vocabulary to understand the logic, the capital.",
+      "correct": "The TOEFL test does not test vocabulary size, but the ability to figure out the logic of the context through basic vocabulary.",
+      "points": [
+        "「托福」说成 tofu（豆腐），应为 TOEFL；「考试」= test",
+        "「考的不是…而是…」是 not A but B 结构，原句 is not begin the political 全散；「单词量」= vocabulary size（不是 the number of 单词，中英混杂）",
+        "「揣摩…逻辑」= figure out the logic of；「上下文」= context（原文没译出）；「能力」= ability",
+        "「基础词汇」the basic vocabulary 用对了，但后面 the capital（资本）是「注意力」的错位残片，不属于这句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "托福",
+          "wrong": "tofu",
+          "correct": "TOEFL",
+          "note": "tofu 是豆腐，音近误选"
+        },
+        {
+          "zh": "单词量",
+          "wrong": "the number of 单词",
+          "correct": "vocabulary size",
+          "note": "「单词量」是固定说法 vocabulary size"
+        },
+        {
+          "zh": "上下文",
+          "wrong": "the logic",
+          "correct": "context",
+          "note": "「上下文」= context，这句整词丢失"
+        },
+        {
+          "zh": "揣摩",
+          "wrong": "to extend",
+          "correct": "figure out / make out",
+          "note": "extend 是「延伸」，不是「揣摩」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-05",
+      "date": "2026-12-17",
+      "zh": "对方是不是一个能讲道理的人",
+      "wrong": "Whether it is a can, so logic today the others.",
+      "correct": "Is the other person someone who can be reasoned with?",
+      "points": [
+        "「能讲道理的人」= a reasonable person / someone who can be reasoned with；原句 a can, so logic 不成词",
+        "「对方」是 the other person，the others 是「其他人」",
+        "Whether 引导的是陈述性从句，问句要倒装：Is the other person ...?"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "能讲道理的人",
+          "wrong": "a can, so logic",
+          "correct": "a reasonable person / someone who can be reasoned with",
+          "note": "讲道理 ≠ speak logic，用 reasonable 或 be reasoned with"
+        },
+        {
+          "zh": "对方",
+          "wrong": "the others",
+          "correct": "the other person",
+          "note": "the others 是「其他人（复数）」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-06",
+      "date": "2026-12-17",
+      "zh": "我们当前最重要的事情是什么？为什么",
+      "wrong": "What is we most things, why",
+      "correct": "What is the most important thing for us right now? Why?",
+      "points": [
+        "What is we most things 主语和表语都错位：应为 What is the most important thing for us...",
+        "「当前」= right now / at present，原句丢了"
+      ],
+      "tags": [
+        "语法",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "当前",
+          "wrong": "（丢失）",
+          "correct": "right now / at present",
+          "note": "「当前」没有译出来"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-07",
+      "date": "2026-12-17",
+      "zh": "如果我们当前这是最当前最重要的事，那请简单把一切注意力都放在它上面",
+      "wrong": "if I can sure what is there is the most important and pay attention to into it in the leader, the capital.",
+      "correct": "If this is the single most important thing for us right now, then simply put all your attention on it.",
+      "points": [
+        "「注意力」说成 the capital（资本）/ in the leader，应为 attention；「把注意力放在…上」= put all your attention on it",
+        "sure 是形容词，不能当动词（can sure ×）→ be sure；if I can sure what is there is 谓语堆叠不成句",
+        "「简单（地）」= simply；「一切」= all；「最当前最重要」可译 the single most important ... right now"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "注意力",
+          "wrong": "capital / leader",
+          "correct": "attention",
+          "note": "capital 是「资本」，leader 是「领导」，音近误选"
+        },
+        {
+          "zh": "把…放在…上",
+          "wrong": "pay attention to into it",
+          "correct": "put ... attention on it",
+          "note": "pay attention to 后直接跟宾语，不能又加 into"
+        },
+        {
+          "zh": "简单地",
+          "wrong": "（丢失）",
+          "correct": "simply",
+          "note": "「请简单把…」的 simply 缺了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-08",
+      "date": "2026-12-17",
+      "zh": "在团队这件事上，什么更重要？得到的结论是：选一件发展迅速的事情去做最重要",
+      "wrong": "What is more important to choose a developing rapid and to do most important,",
+      "correct": "When it comes to a team, what is more important? The conclusion is: choosing something that is growing fast to work on is the most important.",
+      "points": [
+        "「在团队这件事上」整句丢了，应为 when it comes to a team",
+        "「发展迅速的」= growing fast / fast-growing；developing rapid 语序和词性都不对（rapid 是形容词）",
+        "「结论是」the conclusion is 丢了，只剩 to do most important"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "发展迅速的",
+          "wrong": "developing rapid",
+          "correct": "growing fast / fast-growing",
+          "note": "副词修饰动词：growing fast；或合成形容词 fast-growing"
+        },
+        {
+          "zh": "在团队这件事上",
+          "wrong": "（丢失）",
+          "correct": "when it comes to a team",
+          "note": "固定句式 when it comes to ..."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-09",
+      "date": "2026-12-17",
+      "zh": "如果一个团队正在做的事情发展迅速，那么即使大家各有缺点又能怎么样",
+      "wrong": "if the team are do the thing which is developed. Repay. And so, although there was a disadvantage,",
+      "correct": "If what a team is doing is growing fast, so what if everyone has their shortcomings?",
+      "points": [
+        "team 作整体用单数 is；are do 两个动词叠用，应为 is doing",
+        "「正在做的事情」= what the team is doing（what 从句），the thing which is developed 是「被开发的东西」，意思不对",
+        "「缺点」说成 disadvantage（劣势），应为 shortcomings / flaws",
+        "「又能怎么样」= so what?（Repay 是听错的残片），原句 although 转折也没接完"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "缺点",
+          "wrong": "disadvantage",
+          "correct": "shortcoming / flaw",
+          "note": "disadvantage 是「劣势」，缺点是 shortcoming"
+        },
+        {
+          "zh": "又能怎么样",
+          "wrong": "although / Repay",
+          "correct": "so what?",
+          "note": "「又能怎么样」= so what，不是「虽然」"
+        },
+        {
+          "zh": "发展迅速",
+          "wrong": "is developed",
+          "correct": "is growing fast",
+          "note": "developed 是「发达的/被开发的」，不是「正在快速发展」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-10",
+      "date": "2026-12-17",
+      "zh": "反正大家都很忙，忙着发展、忙着打仗、忙着救火，甚至忙着数钱，哪还有空去想别的事",
+      "wrong": "and they were busy developing, busy making BD better, busy striking BD, busy pulling fire, and busy cleaning money—having no time to do anything—",
+      "correct": "Everyone is too busy anyway — busy growing, busy fighting battles, busy putting out fires, and even busy counting money — so who has time to think about anything else?",
+      "points": [
+        "「打仗」说成 striking BD（BD 是听错残片），应为 fighting battles / fighting a war",
+        "「救火」说成 pulling fire，搭配应为 putting out fires",
+        "「数钱」说成 cleaning money（洗钱/清洁），应为 counting money",
+        "busy doing 结构用对了；但时态用 were，前文是现在假设，应统一为 is",
+        "「哪还有空去想别的事」的反问句整句丢了，只剩 having no time to do anything"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "打仗",
+          "wrong": "striking BD",
+          "correct": "fighting battles",
+          "note": "strike 是「击打」，打仗是 fight a battle/war"
+        },
+        {
+          "zh": "救火",
+          "wrong": "pulling fire",
+          "correct": "putting out fires",
+          "note": "「灭火」固定说法 put out a fire"
+        },
+        {
+          "zh": "数钱",
+          "wrong": "cleaning money",
+          "correct": "counting money",
+          "note": "clean money 是「洗钱」，数钱是 count money"
+        },
+        {
+          "zh": "哪还有空",
+          "wrong": "having no time to do anything",
+          "correct": "who has time to ...?",
+          "note": "反问语气丢了，意思从「哪有空」变成「没空」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-11",
+      "date": "2026-12-17",
+      "zh": "如果团队正在做的事情发展极其缓慢，那么各种问题都会出现，且问题的作用会被放大",
+      "wrong": "however, if the team was doing the things...Develop a slow and there were many problems. Will was apart, and the effect will be apart.",
+      "correct": "However, if what the team is doing is growing extremely slowly, then all kinds of problems will appear, and the effect of those problems will be amplified.",
+      "points": [
+        "「发展极其缓慢」= is growing extremely slowly；develop a slow 词性错（slow 是形容词）",
+        "时态混用 was / were / will，假设句要统一：is doing → will appear",
+        "「被放大」说成 will be apart（apart 是「分开」），应为 will be amplified / magnified",
+        "「各种问题」= all kinds of problems；「问题的作用」= the effect of the problems"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "被放大",
+          "wrong": "be apart",
+          "correct": "be amplified / magnified",
+          "note": "apart 是「分开」，放大是 amplify"
+        },
+        {
+          "zh": "极其缓慢",
+          "wrong": "a slow",
+          "correct": "extremely slowly",
+          "note": "修饰动词 grow 要用副词 slowly"
+        },
+        {
+          "zh": "各种问题",
+          "wrong": "many problems",
+          "correct": "all kinds of problems",
+          "note": "「各种」是 all kinds of"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-12",
+      "date": "2026-12-17",
+      "zh": "在买到具有可持续长期增长率的可增值资产之后，一直握着不动最重要，这是对自己负责",
+      "wrong": "After that, by managing the long time, going through practice and struggle, the practical and holding on the distance are most important to have an advantage.",
+      "correct": "After buying an appreciating asset with a sustainable long-term growth rate, the most important thing is to hold on and do nothing — that is being responsible for yourself.",
+      "points": [
+        "「具有可持续长期增长率的」= with a sustainable long-term growth rate；managing the long time 完全没译出",
+        "「可增值资产」= an appreciating asset；practical 是「实用的」",
+        "「握着不动」说成 holding on the distance（distance 是距离），应为 holding on / sitting tight",
+        "「对自己负责」说成 to have an advantage（有优势），应为 being responsible for yourself",
+        "going through practice and struggle 是原文没有的信息（「经历实践和挣扎」）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "可持续的长期增长率",
+          "wrong": "managing the long time",
+          "correct": "a sustainable long-term growth rate",
+          "note": "「增长率」= growth rate，「可持续」= sustainable"
+        },
+        {
+          "zh": "可增值资产",
+          "wrong": "the practical",
+          "correct": "an appreciating asset",
+          "note": "appreciate 作动词是「增值」，appreciating asset 是可增值资产"
+        },
+        {
+          "zh": "握着不动",
+          "wrong": "holding on the distance",
+          "correct": "holding on / sitting tight",
+          "note": "hold on 不加 the distance（距离）"
+        },
+        {
+          "zh": "对自己负责",
+          "wrong": "to have an advantage",
+          "correct": "being responsible for yourself",
+          "note": "「负责」= be responsible for，不是「有优势」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-13",
+      "date": "2026-12-17",
+      "zh": "成长率决定价值增长，一定要投资比自己更牛的人",
+      "wrong": "Having practical experience for yourself, the percent of going can make the logic, and you must invest in the people.",
+      "correct": "The growth rate determines value growth, and you must invest in people who are better than you.",
+      "points": [
+        "「成长率」说成 the percent of going（逐字硬拼），应为 the growth rate",
+        "「价值增长」= value growth；「决定」= determines，make the logic 是「讲逻辑」",
+        "「比自己更牛的人」= people better than you，the people 只说了「那些人」，比较对象丢了",
+        "Having practical experience for yourself 是原文没有的信息"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "成长率",
+          "wrong": "the percent of going",
+          "correct": "the growth rate",
+          "note": "成长率 = growth rate；percent 是百分比"
+        },
+        {
+          "zh": "价值增长",
+          "wrong": "make the logic",
+          "correct": "value growth",
+          "note": "logic 是逻辑，value growth 才是价值增长"
+        },
+        {
+          "zh": "比自己更牛的人",
+          "wrong": "the people",
+          "correct": "people better than you",
+          "note": "比较对象 better than you 整块丢失"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-14",
+      "date": "2026-12-17",
+      "zh": "一切的功课与努力都要在钱打出去之前完成",
+      "wrong": "Better yourself, all of the code. And the driver should be finished before the money comes out.",
+      "correct": "All the homework and effort must be finished before the money goes out.",
+      "points": [
+        "「功课」说成 the driver（司机），应为 homework / preparation；「努力」= effort",
+        "「钱打出去」说成 the money comes out（出来），应为 the money goes out（出去）",
+        "Better yourself, all of the code 与原文无关（code 是代码），是上一段残留的碎片",
+        "「一切的」= all the，结构对但主语被碎片打断"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "功课",
+          "wrong": "the driver",
+          "correct": "homework / preparation",
+          "note": "driver 是司机，音近误选"
+        },
+        {
+          "zh": "努力",
+          "wrong": "（丢失）",
+          "correct": "effort",
+          "note": "「努力」= effort，这句没译出"
+        },
+        {
+          "zh": "钱打出去",
+          "wrong": "the money comes out",
+          "correct": "the money goes out",
+          "note": "come out 是「出来」，钱出去用 go out"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-15",
+      "date": "2026-12-17",
+      "zh": "在金融的世界里，也没有什么可以打败钱这个东西",
+      "wrong": "In the medical student, nothing can beat the money.",
+      "correct": "In the financial world, nothing can beat money.",
+      "points": [
+        "「金融的世界」说成 the medical student（医学生），应为 the financial world",
+        "money 泛指不加 the；「也没有什么可以打败钱这个东西」= nothing can beat money",
+        "beat 用对了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "金融的世界",
+          "wrong": "the medical student",
+          "correct": "the financial world",
+          "note": "medical 是医学的，financial 是金融的——又一处音近错位"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-16",
+      "date": "2026-12-17",
+      "zh": "自己不懂的东西，无论看起来多好，都不能胡乱参加",
+      "wrong": "I don't know what I cannot do. Interpret in whatever is like beautiful.",
+      "correct": "Whatever you don't understand, no matter how good it looks, you must not get involved in blindly.",
+      "points": [
+        "「自己不懂的东西」= whatever you don't understand（原句主语换成了 I，且 I don't know what I cannot do 是「我不知道我做不到什么」）",
+        "「无论看起来多好」= no matter how good it looks；is like beautiful 不成句",
+        "「胡乱参加」= get involved in blindly / jump in blindly；Interpret in 是「解读」",
+        "「不能」= must not，语气比 cannot 更贴「不许」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "无论看起来多好",
+          "wrong": "whatever is like beautiful",
+          "correct": "no matter how good it looks",
+          "note": "「看起来」= look，不是 is like"
+        },
+        {
+          "zh": "胡乱参加",
+          "wrong": "Interpret in",
+          "correct": "get involved in blindly",
+          "note": "interpret 是「解释」，参加是 take part in / get involved in"
+        },
+        {
+          "zh": "自己不懂的东西",
+          "wrong": "I don't know what I cannot do",
+          "correct": "whatever you don't understand",
+          "note": "意思从「不懂什么」滑成「做不到什么」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-17",
+      "date": "2026-12-17",
+      "zh": "事实上，我是在与我的每一个技能谈恋爱：呵护她、关心她、哄她开心、跟她一起嗨，爱得死要活",
+      "wrong": "In fact, I was take part in every skill to in love. I hold you, I take part in, I happy to you. I hide with their love in my in love,",
+      "correct": "In fact, I am in love with every one of my skills: I cherish her, care for her, make her happy, have fun with her, and love her madly.",
+      "points": [
+        "「谈恋爱」= be in love with / dating；was take part in 是 be + 动词原形叠用，且 take part in 是「参加」",
+        "「呵护」说成 I hold you（我抱你），应为 cherish / take care of",
+        "「哄她开心」说成 I happy to you（happy 是形容词不能当动词），应为 make her happy",
+        "「跟她一起嗨」说成 hide with their love（hide 是躲），应为 have fun with her / hang out with her",
+        "「爱得死要活」= love her madly / love her to death；in my in love 不成词",
+        "代词不统一（you / her / their / my），应统一为 her"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "谈恋爱",
+          "wrong": "take part in ... to in love",
+          "correct": "be in love with",
+          "note": "take part in 是「参加活动」，谈恋爱是 be in love with"
+        },
+        {
+          "zh": "呵护",
+          "wrong": "hold",
+          "correct": "cherish / care for",
+          "note": "hold 是「抱/握」，呵护是 cherish"
+        },
+        {
+          "zh": "哄她开心",
+          "wrong": "I happy to you",
+          "correct": "make her happy",
+          "note": "happy 是形容词，要 make sb happy"
+        },
+        {
+          "zh": "一起嗨",
+          "wrong": "hide with their love",
+          "correct": "have fun together / hang out",
+          "note": "hide 是「躲」，嗨是 have fun"
+        },
+        {
+          "zh": "爱得死要活",
+          "wrong": "in my in love",
+          "correct": "love her madly / to death",
+          "note": "「死要活」= madly / to death"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-18",
+      "date": "2026-12-17",
+      "zh": "想拆散我们？没门",
+      "wrong": "and what is I trust myself no chance.",
+      "correct": "Want to break us up? No way!",
+      "points": [
+        "「拆散我们」= break us up / tear us apart，原句没译出",
+        "「没门」= No way! / Not a chance!；I trust myself no chance 不成句（trust 是信任）",
+        "整句要还原成反问 + 断然否定的口语结构，不硬凑长句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "拆散我们",
+          "wrong": "（丢失）",
+          "correct": "break us up / tear us apart",
+          "note": "拆散一对人 = break sb up"
+        },
+        {
+          "zh": "没门",
+          "wrong": "I trust myself no chance",
+          "correct": "No way! / Not a chance!",
+          "note": "「没门」是口语断然否定，不是 trust myself"
         }
       ]
     }
