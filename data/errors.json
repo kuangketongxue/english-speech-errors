@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -3171,6 +3171,1116 @@
           "wrong": "I trust myself no chance",
           "correct": "No way! / Not a chance!",
           "note": "「没门」是口语断然否定，不是 trust myself"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-01",
+      "date": "2026-12-18",
+      "zh": "执行力就是指一个人是否想清楚，知道要怎么一步步做下去。",
+      "wrong": "Out of the practical things is a person if can clear thinking how to do one by one,",
+      "correct": "Execution is about whether a person has thought things through and knows how to do them step by step.",
+      "points": [
+        "「执行力」说成 Out of the practical things（碎片），应为 execution",
+        "「是否想清楚」= whether you have thought things through；原句 if can clear thinking 不成句",
+        "「一步步做下去」= do ... step by step / one step at a time，one by one 指「一个接一个（人或物）」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "执行力",
+          "wrong": "Out of the practical things",
+          "correct": "execution",
+          "note": "执行力 = execution / ability to follow through，别拆成描述性碎片"
+        },
+        {
+          "zh": "想清楚",
+          "wrong": "clear thinking",
+          "correct": "think it through",
+          "note": "「想清楚」是动词短语，不是名词 clear thinking（清晰的思维）"
+        },
+        {
+          "zh": "一步步做下去",
+          "wrong": "to do one by one",
+          "correct": "do ... step by step",
+          "note": "one by one 指一个一个（人/物），不是一步一步"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-02",
+      "date": "2026-12-18",
+      "zh": "如果你会做，直接去做就是了",
+      "wrong": "if you can do or to do directly.",
+      "correct": "If you know how to do it, just go ahead and do it.",
+      "points": [
+        "「会做」= know how to do it（会用 know how to，不是 can do）",
+        "「直接去做就是了」= just do it / go ahead and do it；to do directly 没有主语不成句，directly 是副词「直接地」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "会做",
+          "wrong": "can do",
+          "correct": "know how to do it",
+          "note": "can 只表能力/许可，「会（方法）」用 know how to"
+        },
+        {
+          "zh": "直接去做就是了",
+          "wrong": "to do directly",
+          "correct": "just do it / go ahead and do it",
+          "note": "口语祈使句，不需要 to do"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-03",
+      "date": "2026-12-18",
+      "zh": "如果你不会做，当然要去学，学会了就开始做",
+      "wrong": "If you didn't do, not do. Of course to study, study. Okay, and begin to do.",
+      "correct": "If you don't know how to do it, of course you should learn it; once you've learned it, start doing it.",
+      "points": [
+        "「不会做」写成 didn't do（没做过），应为 don't know how to do it",
+        "「当然要去学」写成 Of course to study（无主语无谓语），应为 of course you should learn it",
+        "「学会了」= once you've learned it（完成时）；begin to do 缺宾语（do what?）",
+        "「学」一项技能用 learn，study 偏研读/学习学科"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "不会做",
+          "wrong": "didn't do",
+          "correct": "don't know how to do it",
+          "note": "didn't do 是「没做」"
+        },
+        {
+          "zh": "学",
+          "wrong": "study",
+          "correct": "learn",
+          "note": "学一项技能用 learn (it)，study 偏学科研读"
+        },
+        {
+          "zh": "学会了",
+          "wrong": "study",
+          "correct": "once you've learned it",
+          "note": "「学会了」是结果，用完成时"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-04",
+      "date": "2026-12-18",
+      "zh": "如果你学不会，那原本就应该接着学",
+      "wrong": "And if you study, did not study, and should be to study.",
+      "correct": "If you still can't learn it, then you should just keep learning.",
+      "points": [
+        "「学不会」= can't learn it / fail to master it，不是 did not study（没学）",
+        "「接着学」= keep learning；should be to study 结构错"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "学不会",
+          "wrong": "did not study",
+          "correct": "can't learn it / fail to master it",
+          "note": "did not study = 没学，不是「学不会」"
+        },
+        {
+          "zh": "接着学",
+          "wrong": "should be to study",
+          "correct": "keep learning",
+          "note": "「接着/继续」= keep doing"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-05",
+      "date": "2026-12-18",
+      "zh": "每个人都很擅长把很多没必要的事情做到底，所以每个人都有很强的执行力，只不过总是在不必要的事情上。",
+      "wrong": "Everyone can be good at do. Many unnecessary to some things to do in times. Therefore, every day of us can all have the strong particulars. But in the necessary things our doing have disappeared.",
+      "correct": "Everyone is good at seeing many unnecessary things through to the end, so everyone has strong execution — it's just always spent on unnecessary things.",
+      "points": [
+        "be good at do → be good at doing（at 后接动名词）",
+        "「把…做到底」= see ... through to the end / do ... to the end，to do in times 不成短语",
+        "「每个人」= everyone，不是 every day of us（每天）；「很强的执行力」= strong execution，particulars 是「细节」",
+        "「只不过总是在不必要的事情上」原句没把这层转折说清；in the necessary things our doing have disappeared 语法散（our doing 应为 our execution，have → has）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "擅长做",
+          "wrong": "be good at do",
+          "correct": "be good at doing",
+          "note": "介词 at 后必须接动名词"
+        },
+        {
+          "zh": "做到底",
+          "wrong": "to do in times",
+          "correct": "see ... through to the end / do ... to the end",
+          "note": "「到底」= to the end / through"
+        },
+        {
+          "zh": "执行力",
+          "wrong": "the strong particulars",
+          "correct": "strong execution",
+          "note": "execution / ability to get things done；particulars 是「细节」"
+        },
+        {
+          "zh": "每个人",
+          "wrong": "every day of us",
+          "correct": "everyone / each of us",
+          "note": "every day 是「每天」，不是「每个人」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-06",
+      "date": "2026-12-18",
+      "zh": "我们最近好像失灵了。",
+      "wrong": "（整句没说出来）",
+      "correct": "Lately, it seems something has gone wrong with us.",
+      "points": [
+        "这句在英文里整句丢了（直接从「身体里不只有一个自我」开始说）",
+        "「失灵」= stop working / go wrong / malfunction"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "失灵",
+          "wrong": "（丢失）",
+          "correct": "stop working / go wrong / malfunction",
+          "note": "失灵 = 不工作了，口语说 something has gone wrong with us"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-07",
+      "date": "2026-12-18",
+      "zh": "我们身体里不只有一个自我，所谓更为理性的人，其实是前额脑叶区域相对发达的人。",
+      "wrong": "Our body cannot only have one person by ourselves. With more people, the fortune brain area can be developed.",
+      "correct": "There is more than one self inside us. The so-called more rational person is actually someone whose prefrontal lobe area is relatively well developed.",
+      "points": [
+        "「不只有一个自我」= more than one self，不是 cannot only have one person（person 是「人」，自我 = self）",
+        "「更为理性的人」说成 With more people（更多人），应为 a more rational person",
+        "「前额脑叶区域」= prefrontal lobe area / prefrontal cortex，fortune（运气/财富）音近错词",
+        "「相对发达」= relatively well developed；can be developed 是「能被开发」，丢了「相对」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "自我",
+          "wrong": "person",
+          "correct": "self",
+          "note": "「自我」= self（复数 selves）；person 是「人」"
+        },
+        {
+          "zh": "理性",
+          "wrong": "（丢失）",
+          "correct": "rational",
+          "note": "With more people 没译出「理性」"
+        },
+        {
+          "zh": "前额脑叶区域",
+          "wrong": "the fortune brain area",
+          "correct": "the prefrontal lobe area / prefrontal cortex",
+          "note": "前额 = prefrontal；fortune 是「运气/财富」"
+        },
+        {
+          "zh": "发达",
+          "wrong": "can be developed",
+          "correct": "is (relatively) well developed",
+          "note": "发达 = well-developed（形容词）"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-08",
+      "date": "2026-12-18",
+      "zh": "我们的战车其实挺烂的，跑起来歪歪扭扭，弄不好就会兜圈子，马不听话，骑手粘肉。",
+      "wrong": "Our fire card is all bad and runs side by side, and cannot circle. The house didn't secret, and the reader is young.",
+      "correct": "Our chariot is actually pretty shabby: it wobbles when it runs and easily goes in circles. The horse won't obey, and the rider is weak.",
+      "points": [
+        "「战车」说成 fire card，应为 chariot",
+        "「挺烂的」= pretty bad / shabby，all bad 是「全坏」",
+        "「歪歪扭扭」= wobble / stagger，side by side 是「并排」",
+        "「弄不好就会兜圈子」= easily goes in circles；cannot circle（不会兜圈）意思反了",
+        "「马」说成 house（房子）；「不听话」= won't obey / won't listen，didn't secret 不成词",
+        "「骑手」说成 reader（读者），应为 rider；「粘肉」（应为孱弱/瘦弱）用 weak"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "战车",
+          "wrong": "fire card",
+          "correct": "chariot",
+          "note": "战车 = chariot"
+        },
+        {
+          "zh": "歪歪扭扭",
+          "wrong": "side by side",
+          "correct": "wobble / go crooked",
+          "note": "side by side = 并排"
+        },
+        {
+          "zh": "兜圈子",
+          "wrong": "cannot circle",
+          "correct": "go in circles",
+          "note": "go in circles = 兜圈子；cannot 把意思说反了"
+        },
+        {
+          "zh": "马",
+          "wrong": "house",
+          "correct": "horse",
+          "note": "house 房子 / horse 马，音近"
+        },
+        {
+          "zh": "听话（服从）",
+          "wrong": "secret",
+          "correct": "obey / listen",
+          "note": "obey = 服从；secret 是「秘密」"
+        },
+        {
+          "zh": "骑手",
+          "wrong": "reader",
+          "correct": "rider",
+          "note": "rider = 骑手；reader = 读者"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-09",
+      "date": "2026-12-18",
+      "zh": "我们真正的任务是想办法让骑手尽快成长，想办法让白马和黑马一样强大，想办法让骑手和马配合好。",
+      "wrong": "Our real task is thinking to let the reader grow up. In our best forward thinking, we make the black house white. House and black house.",
+      "correct": "Our real task is to find a way to help the rider grow up as quickly as possible, to make the white horse as strong as the black horse, and to get the rider and the horses to work well together.",
+      "points": [
+        "「想办法」= find a way to / figure out how to，不是 is thinking to（结构错）",
+        "「尽快」= as quickly as possible，原句丢了",
+        "「让白马和黑马一样强大」写成 make the black house white（把黑房子刷白），意思完全变了：make the white horse as strong as the black horse",
+        "「配合好」= work well together / coordinate，原句没说出来",
+        "骑手 reader → rider（本段反复出现，见第 08 条）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "想办法做",
+          "wrong": "thinking to",
+          "correct": "find a way to / figure out how to",
+          "note": "「想办法做」= find a way to do"
+        },
+        {
+          "zh": "尽快",
+          "wrong": "（丢失）",
+          "correct": "as quickly as possible",
+          "note": "「尽快」原句丢失"
+        },
+        {
+          "zh": "一样强大",
+          "wrong": "make ... white",
+          "correct": "as strong as",
+          "note": "比较结构 as + adj. + as"
+        },
+        {
+          "zh": "配合好",
+          "wrong": "（丢失）",
+          "correct": "work well together / coordinate",
+          "note": "配合 = work / coordinate well together"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-10",
+      "date": "2026-12-18",
+      "zh": "最终我们必须接受一个现实：白马骑黑马，骑手谁都干不掉。",
+      "wrong": "To more stronger thinking to match the reader and house, we must attack a fact: actually, the black house, the White House, and reader all didn't bite themselves.",
+      "correct": "In the end, we must accept a reality: the white horse, the black horse, and the rider — none of them can get rid of the others.",
+      "points": [
+        "「接受一个现实」说成 attack a fact（攻击一个事实），应为 accept a reality",
+        "「干不掉」说成 didn't bite themselves（没咬自己），应为 can't get rid of / can't do away with；bite 是「咬」",
+        "more stronger 双重比较级错误（more + -er），stronger 就够了",
+        "「谁都干不掉谁」是互相否定：none of them can get rid of the others，不是 themselves 自己咬自己"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "接受（现实）",
+          "wrong": "attack",
+          "correct": "accept",
+          "note": "attack = 攻击；accept = 接受"
+        },
+        {
+          "zh": "现实",
+          "wrong": "fact",
+          "correct": "reality",
+          "note": "fact 是「事实」，reality 更贴「现实」"
+        },
+        {
+          "zh": "干不掉",
+          "wrong": "didn't bite",
+          "correct": "can't get rid of / can't do away with",
+          "note": "bite 是「咬」；get rid of 才是「除掉」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-11",
+      "date": "2026-12-18",
+      "zh": "如果白马、黑马被干掉了，骑手驾驭谁？战车还能跑吗？",
+      "wrong": "If the black house and White House are key, and read to who can return to read, and the car came to ride,",
+      "correct": "If the white horse and the black horse are got rid of, who will the rider drive? Can the chariot still run?",
+      "points": [
+        "「被干掉了」说成 are key（是关键），应为 are got rid of / are eliminated",
+        "「驾驭」= drive / control / steer，「骑手驾驭谁」= who will the rider drive?",
+        "「战车还能跑吗」整句未成形：Can the chariot still run? 战车 = chariot，car 是「汽车」"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "被干掉",
+          "wrong": "are key",
+          "correct": "are got rid of / are eliminated",
+          "note": "key 是「关键」；get rid of 才是「干掉」"
+        },
+        {
+          "zh": "驾驭",
+          "wrong": "read / return to read",
+          "correct": "drive / steer",
+          "note": "驾驭 = drive / steer（车、马）"
+        },
+        {
+          "zh": "战车",
+          "wrong": "the car",
+          "correct": "chariot",
+          "note": "chariot = 战车；car = 汽车"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-12",
+      "date": "2026-12-18",
+      "zh": "我们要让原认知正常工作，让它知道什么是好，什么是不好，什么是更好，什么是最好。",
+      "wrong": "you are a rather person to work ridiculous, and let how what is the good? What is the bad?What is the most good?",
+      "correct": "We need to get metacognition working properly, so that it knows what is good, what is bad, what is better, and what is best.",
+      "points": [
+        "「原认知/元认知」= metacognition，原句没说出来",
+        "「什么是好/不好」= what is good / what is bad；good/bad 是一般形容词，加 the 变成 the good（好人/好处）",
+        "「更好/最好」= better / best（good 的比较级是 better，不是 more good / most good）",
+        "「让它知道」= let it know / so that it knows，let how what is 不成句"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "元认知（原认知）",
+          "wrong": "（丢失）",
+          "correct": "metacognition",
+          "note": "元认知 = metacognition（meta + cognition）"
+        },
+        {
+          "zh": "更好/最好",
+          "wrong": "more good / most good",
+          "correct": "better / best",
+          "note": "good 的比较级、最高级是 better / best"
+        },
+        {
+          "zh": "让它知道",
+          "wrong": "let how what is",
+          "correct": "let it know / so that it knows",
+          "note": "「让它知道」= let it know"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-13",
+      "date": "2026-12-18",
+      "zh": "黑马有黑马的用处，白马有白马的用处，它们是互相需要的，谁离了谁都不行。",
+      "wrong": "The black house have the black house useful, the White House and the White House useful? There are needed in oneself, and who can live who the black house?",
+      "correct": "The black horse has its uses, and the white horse has its uses too; they need each other — neither can do without the other.",
+      "points": [
+        "「有…的用处」= has its uses（主语单数用 has）；useful 是形容词不能作宾语，要用名词 uses",
+        "「互相需要」= need each other，不是 There are needed in oneself",
+        "「谁离了谁都不行」= neither can do without the other / neither can live without the other",
+        "house → horse 又一次（本段反复出现，horse / house 音近）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "用处",
+          "wrong": "useful",
+          "correct": "uses",
+          "note": "have its uses；useful 是形容词不能当宾语"
+        },
+        {
+          "zh": "互相需要",
+          "wrong": "needed in oneself",
+          "correct": "need each other",
+          "note": "互相 = each other，不是 oneself（自己）"
+        },
+        {
+          "zh": "离了谁都不行",
+          "wrong": "who can live who",
+          "correct": "can't do without each other",
+          "note": "do without = 没有…也行；neither can do without the other"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-14",
+      "date": "2026-12-18",
+      "zh": "黑马离心脏最近，所以最先获得血液和各种养分，然后是白马，最后才是骑手。",
+      "wrong": "This are last的brain, and therefore they can bring the brain and out of the circle, and the brain and mode of the reader.",
+      "correct": "The black horse is closest to the heart, so it gets blood and nutrients first; then the white horse, and the rider comes last.",
+      "points": [
+        "「离心脏最近」= closest to the heart；原句没说出来，This are last的brain 中英混杂且主谓不一致（This is）",
+        "「血液和各种养分」= blood and various nutrients，原句没说出来",
+        "「最先…然后…最后才是」= first ... then ... and ... comes last"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "离…最近",
+          "wrong": "（丢失）",
+          "correct": "closest to",
+          "note": "离心脏最近 = closest to the heart"
+        },
+        {
+          "zh": "血液和养分",
+          "wrong": "（丢失）",
+          "correct": "blood and nutrients",
+          "note": "养分 = nutrients"
+        },
+        {
+          "zh": "最后才是骑手",
+          "wrong": "last的brain",
+          "correct": "the rider comes last",
+          "note": "「最后才是」= ... comes last"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-15",
+      "date": "2026-12-18",
+      "zh": "当你关掉了朋友圈，不再关心所谓热点，不再随随便便好为人师，而是把自己注意力放在合适的地方（例如自己的成长），你的情绪就开始反转了。",
+      "wrong": "You sort out the pretend of the friends and didn't pay attention to all of the hot topics, and didn't find it too easy to stage themselves. Pay your attention to the comparison place.",
+      "correct": "When you turn off your WeChat Moments, stop caring about so-called hot topics, stop casually lecturing others, and put your attention in the right place (such as your own growth), your emotions start to turn around.",
+      "points": [
+        "「关掉朋友圈」说成 sort out the pretend of the friends，应为 turn off your WeChat Moments（朋友圈 = Moments）",
+        "「不再关心热点」= stop caring about hot topics；didn't pay attention to 是「没注意」，不是主动「不再关心」",
+        "「不再随随便便好为人师」= stop lecturing others / stop being so preachy，原句 stage themselves 没译出",
+        "「注意力放在合适的地方」= put your attention in the right place；comparison 是「比较」不是「合适」，且 pay attention to 后要跟宾语",
+        "「情绪反转」= your emotions start to turn around / shift"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "朋友圈",
+          "wrong": "the pretend of the friends",
+          "correct": "WeChat Moments",
+          "note": "朋友圈 = Moments（微信）"
+        },
+        {
+          "zh": "关掉",
+          "wrong": "sort out",
+          "correct": "turn off / close",
+          "note": "sort out 是「整理」；关掉 = turn off"
+        },
+        {
+          "zh": "好为人师",
+          "wrong": "stage themselves",
+          "correct": "lecture others / be preachy",
+          "note": "好为人师 = like to lecture others"
+        },
+        {
+          "zh": "合适的地方",
+          "wrong": "the comparison place",
+          "correct": "the right place",
+          "note": "comparison 是「比较」；合适 = right / proper"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-16",
+      "date": "2026-12-18",
+      "zh": "在另外一个镜像世界里，有人和你讨论所谓热点，你开始觉得无聊；有人随大流，你却觉得一点都不浮躁。有人为别人操碎了心，你却觉得很可笑。",
+      "wrong": "For example, your thinking has begun to figure out that in another mirror world, they have run to discuss the hot topics. You begin to feel unhappy that there are people to find.A big for. You have no rider to follow. There are people thinking for others, you feel it is fun.",
+      "correct": "For example, in another mirror world, when someone discusses hot topics with you, you begin to find it boring; when someone follows the crowd, you feel they are not restless at all; when someone worries endlessly about others, you find it ridiculous.",
+      "points": [
+        "「镜像世界」= mirror world 用对了 ✓",
+        "「觉得无聊」= find it boring，不是 feel unhappy（不高兴）",
+        "「随大流」= follow the crowd，原句 You have no rider to follow 把 crowd 写成 rider",
+        "「浮躁」= restless / impetuous，「一点都不」= not at all",
+        "「操碎了心」= worry endlessly about / worry oneself sick about；「可笑」= ridiculous / laughable（不是 fun 有趣）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "无聊",
+          "wrong": "unhappy",
+          "correct": "boring / find it boring",
+          "note": "觉得无聊 = find it boring；unhappy 是「不开心」"
+        },
+        {
+          "zh": "随大流",
+          "wrong": "have no rider to follow",
+          "correct": "follow the crowd",
+          "note": "随大流 = follow the crowd / go with the flow"
+        },
+        {
+          "zh": "浮躁",
+          "wrong": "（丢失）",
+          "correct": "restless / impetuous",
+          "note": "浮躁 = restless / impetuous"
+        },
+        {
+          "zh": "操碎了心",
+          "wrong": "thinking for others",
+          "correct": "worry endlessly about others",
+          "note": "操碎心 = worry oneself sick / worry endlessly"
+        },
+        {
+          "zh": "可笑",
+          "wrong": "fun",
+          "correct": "ridiculous / laughable",
+          "note": "可笑 = ridiculous；fun 是「有趣」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-17",
+      "date": "2026-12-18",
+      "zh": "让骑手不断学习新的概念，打磨更新旧的概念，锤炼更好的价值观，反复思考、反复应用，然后把它交给白马，建立正确的情绪。",
+      "wrong": "Then the reader begins to study new consequences, bitter and renew the old president plan, improve more the thinking of the precision, rethinking reviews, and teach the world post to improve the rights emotion to the new knowledge and new skills.",
+      "correct": "Let the rider keep learning new concepts, polish and update old concepts, forge better values, think and apply them again and again, and then hand them over to the white horse to build the right emotions.",
+      "points": [
+        "「概念」说成 consequences（后果），应为 concepts",
+        "「打磨更新」= polish and update，「锤炼更好的价值观」= forge better values，president plan 不成词",
+        "「反复思考、反复应用」= think over and apply again and again；rethinking reviews 不是短语",
+        "「交给白马」= hand them over to the white horse，原句又写成 The White House（白宫）；「正确的情绪」= the right emotions，rights 是名词复数「权利」",
+        "骑手 reader → rider"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "概念",
+          "wrong": "consequences",
+          "correct": "concepts",
+          "note": "consequence = 后果，concept = 概念"
+        },
+        {
+          "zh": "打磨",
+          "wrong": "bitter",
+          "correct": "polish / refine",
+          "note": "bitter 是「苦的/刻薄的」；polish 才是「打磨」"
+        },
+        {
+          "zh": "价值观",
+          "wrong": "president plan",
+          "correct": "values",
+          "note": "values = 价值观"
+        },
+        {
+          "zh": "反复应用",
+          "wrong": "teach the world post",
+          "correct": "apply again and again",
+          "note": "应用 = apply；反复 = again and again"
+        },
+        {
+          "zh": "正确的",
+          "wrong": "the rights",
+          "correct": "the right",
+          "note": "right（正确的）作定语不加 s；rights 是「权利」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-18",
+      "date": "2026-12-18",
+      "zh": "对于这些新知识、新技能，若白马用得多，还能把它传递给黑马，而黑马的反应速度更快，能建立更重要、更有效的快捷方式。",
+      "wrong": "If the White House used more, it could teach the Black House, and the Black House could react more and spend more to rebuild more importantly and more effectively.",
+      "correct": "If the white horse uses these new knowledge and skills more, it can pass them on to the black horse; and the black horse reacts faster and can build more important, more effective shortcuts.",
+      "points": [
+        "「传递给」= pass them on to，teach 是「教」",
+        "「反应速度更快」= reacts faster，不是 react more（反应更多）；原句丢了「快」",
+        "「建立快捷方式」= build shortcuts；spend more 是「花更多（时间/钱）」",
+        "「更重要、更有效」= more important, more effective；more importantly 是副词，修饰动词",
+        "white horse / black horse 是「白马/黑马」，小写连写，不是 White House（白宫）/ Black House"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "传递",
+          "wrong": "teach",
+          "correct": "pass on",
+          "note": "pass ... on to = 传递给"
+        },
+        {
+          "zh": "快捷方式",
+          "wrong": "rebuild ...",
+          "correct": "shortcuts",
+          "note": "shortcut = 捷径、快捷方式"
+        },
+        {
+          "zh": "反应更快",
+          "wrong": "react more",
+          "correct": "react faster",
+          "note": "快用 faster；react more 是「反应更多」"
+        },
+        {
+          "zh": "重要的（形容词）",
+          "wrong": "more importantly",
+          "correct": "more important",
+          "note": "修饰名词用形容词 important，不是副词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-19",
+      "date": "2026-12-18",
+      "zh": "情绪与直觉，本质上就是把学到的东西内化的过程。",
+      "wrong": "Describe ways emotion and particular emotionally is you renew the learning, start thing new, the knowledge.",
+      "correct": "Emotion and intuition are, in essence, the process of internalizing what you've learned.",
+      "points": [
+        "「直觉」说成 particular，应为 intuition；emotionally 是副词「情绪上地」，主语要用名词 emotion",
+        "「本质上」= in essence / essentially，原句丢失",
+        "「内化」= internalize，原句写成 renew（更新）；「把学到的东西」= what you've learned"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "直觉",
+          "wrong": "particular",
+          "correct": "intuition",
+          "note": "intuition = 直觉；particular 是「特定的」"
+        },
+        {
+          "zh": "本质上",
+          "wrong": "（丢失）",
+          "correct": "in essence / essentially",
+          "note": "本质上 = in essence"
+        },
+        {
+          "zh": "内化",
+          "wrong": "renew",
+          "correct": "internalize",
+          "note": "internalize = 内化；renew 是「更新」"
+        },
+        {
+          "zh": "情绪",
+          "wrong": "emotionally",
+          "correct": "emotion",
+          "note": "主语用名词 emotion；emotionally 是副词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-20",
+      "date": "2026-12-18",
+      "zh": "信息的内容内化需要很长的时间，需要很多次的重复和应用，直到能够不假思索地完成，这种重复就是内化的过程。",
+      "wrong": "The renew need long time, need a more reaction, needs the pretend to apply, so that I can finish without thinking.",
+      "correct": "Internalizing information takes a long time and lots of repetition and application, until you can do it without thinking — and that repetition is the process of internalization.",
+      "points": [
+        "「内化」= internalization / internalizing，不是 the renew",
+        "「很长时间」= a long time（long time 缺冠词 a）",
+        "「很多次的重复和应用」= lots of repetition and application；more reaction 是「更多反应」",
+        "「不假思索地完成」do it without thinking 用对了 ✓",
+        "「直到」= until，原句 so that（以便）逻辑不同"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "内化",
+          "wrong": "the renew",
+          "correct": "internalization",
+          "note": "internalize → internalization"
+        },
+        {
+          "zh": "很长的时间",
+          "wrong": "long time",
+          "correct": "a long time",
+          "note": "可数单数前要加 a"
+        },
+        {
+          "zh": "重复",
+          "wrong": "（丢失）",
+          "correct": "repetition",
+          "note": "repetition = 重复"
+        },
+        {
+          "zh": "直到",
+          "wrong": "so that",
+          "correct": "until",
+          "note": "until = 直到；so that = 以便"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-21",
+      "date": "2026-12-18",
+      "zh": "而生产，就是反复应用那些通过重复而完成内化的新技能，通过产出反过来进一步强化这些新技能。",
+      "wrong": "The report is the renew the person, and the person is furniture applied. There are furnish and renew skills, and by produce and strengthen the new skill.",
+      "correct": "Production means repeatedly applying the new skills you've internalized through repetition, and using output to further strengthen those skills.",
+      "points": [
+        "「生产」说成 The report（报告），应为 production",
+        "「反复应用」= repeatedly apply，原句 furniture applied 不成词（furniture 是家具）",
+        "「通过产出」= through output / by producing，produce 是动词不能直接作介词宾语",
+        "「强化」strengthen 用对了 ✓；主语 production 单数 → means"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "生产",
+          "wrong": "The report",
+          "correct": "production",
+          "note": "report = 报告；production = 生产"
+        },
+        {
+          "zh": "反复应用",
+          "wrong": "furniture applied",
+          "correct": "repeatedly apply",
+          "note": "repeatedly = 反复地"
+        },
+        {
+          "zh": "产出（名词）",
+          "wrong": "produce",
+          "correct": "output",
+          "note": "output = 产出；produce 是动词「生产」"
+        },
+        {
+          "zh": "内化的",
+          "wrong": "renew",
+          "correct": "internalized",
+          "note": "internalized = 已内化的"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-22",
+      "date": "2026-12-18",
+      "zh": "最明显的例子就是写作。写作就是反复思考并反复输出思考结果的过程。",
+      "wrong": "For example, thewriter is thinking, and on count to the thinking in the present.",
+      "correct": "The clearest example is writing. Writing is the process of thinking again and again and repeatedly putting the results of that thinking into words.",
+      "points": [
+        "「最明显的例子」= the clearest / most obvious example，原句 For example 是「例如」",
+        "「写作」= writing，thewriter 拼写粘连（the writer 是「作家」）",
+        "「反复思考」= think over and over / think again and again",
+        "「输出思考结果」= put your thinking into words / output what you've thought；on count to the thinking in the present 不成句，且漏了「过程」process"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "最明显的例子",
+          "wrong": "For example",
+          "correct": "the clearest example",
+          "note": "for example = 例如；clearest = 最明显的"
+        },
+        {
+          "zh": "写作",
+          "wrong": "thewriter",
+          "correct": "writing",
+          "note": "writing = 写作；the writer = 作家"
+        },
+        {
+          "zh": "反复思考",
+          "wrong": "on count to the thinking",
+          "correct": "think over and over",
+          "note": "反复 = again and again / over and over"
+        },
+        {
+          "zh": "输出（结果）",
+          "wrong": "in the present",
+          "correct": "put ... into words / output",
+          "note": "输出思考结果 = put your thinking into words"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-23",
+      "date": "2026-12-18",
+      "zh": "在这个过程中，更强的逻辑能力、表达能力、沟通能力，以及更强的感染力和影响力都被内化了。",
+      "wrong": "The stronger the logic can be released, the stronger the explanation can be released, and the stronger the thinking can be released.The stronger reflection and protein can be released.",
+      "correct": "In this process, stronger logic, expression, communication, and stronger appeal and influence all get internalized.",
+      "points": [
+        "「被内化了」说成 can be released（能被释放），应为 are / get internalized",
+        "「逻辑能力、表达能力、沟通能力」= logic, expression, communication (skills)；the stronger the logic... 是「越…越…」结构，不表「都被」",
+        "「感染力」说成 reflection（反思/反射），应为 appeal / charisma；「影响力」说成 protein（蛋白质），应为 influence"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "被内化",
+          "wrong": "released",
+          "correct": "internalized",
+          "note": "release = 释放；internalize = 内化"
+        },
+        {
+          "zh": "表达能力",
+          "wrong": "explanation",
+          "correct": "expression",
+          "note": "expression = 表达；explanation = 解释"
+        },
+        {
+          "zh": "沟通能力",
+          "wrong": "（丢失）",
+          "correct": "communication",
+          "note": "communication skills = 沟通能力"
+        },
+        {
+          "zh": "感染力",
+          "wrong": "reflection",
+          "correct": "appeal / charisma",
+          "note": "reflection 是「反思」；appeal = 感染力"
+        },
+        {
+          "zh": "影响力",
+          "wrong": "protein",
+          "correct": "influence",
+          "note": "protein 是「蛋白质」，音近误用"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-24",
+      "date": "2026-12-18",
+      "zh": "而且，发生这一切的原因和结果，都是原认知能力不断强化与内化。",
+      "wrong": "Because of and with the out of the present, can renew and present lots of the outdoor",
+      "correct": "Moreover, both the cause and the result of all this are the constant strengthening and internalization of metacognition.",
+      "points": [
+        "「原因和结果」= the cause and the result，原句 Because of ... 只剩「因为」",
+        "「元认知能力」= metacognition，原句 the out of the present 没译出",
+        "「不断强化与内化」= constant strengthening and internalization，renew and present 不是"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "原因和结果",
+          "wrong": "Because of",
+          "correct": "the cause and the result",
+          "note": "because of 是介词短语「因为」，不能当主语"
+        },
+        {
+          "zh": "元认知能力",
+          "wrong": "the out of the present",
+          "correct": "metacognition",
+          "note": "metacognition = 元认知"
+        },
+        {
+          "zh": "强化与内化",
+          "wrong": "renew and present",
+          "correct": "strengthening and internalization",
+          "note": "strengthen → strengthening；internalize → internalization"
+        },
+        {
+          "zh": "不断的",
+          "wrong": "lots of",
+          "correct": "constant",
+          "note": "constant = 不断的"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-25",
+      "date": "2026-12-18",
+      "zh": "没有产出的教育，其实是没有任何教育的。",
+      "wrong": "of the study is nothing.",
+      "correct": "Education without output is, in fact, no education at all.",
+      "points": [
+        "「产出的教育」= education without output / education that produces nothing；outdoor 是「户外」不是 output",
+        "「其实没有」= is no education at all；study 是「学习/研究」，教育 = education"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "产出",
+          "wrong": "outdoor",
+          "correct": "output",
+          "note": "outdoor = 户外；output = 产出"
+        },
+        {
+          "zh": "教育",
+          "wrong": "study",
+          "correct": "education",
+          "note": "study 是「学习/研究」，education = 教育"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-26",
+      "date": "2026-12-18",
+      "zh": "你不生产，实际上就什么都没有。",
+      "wrong": "You do not produce, and is nothing.",
+      "correct": "If you don't produce, you actually have nothing.",
+      "points": [
+        "句子缺主语和连接：You do not produce, and is nothing → If you don't produce, you have nothing.",
+        "「实际上」= actually / in fact，原句漏了"
+      ],
+      "tags": [
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "实际上",
+          "wrong": "（丢失）",
+          "correct": "actually / in fact",
+          "note": "「实际上」原句丢失"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-27",
+      "date": "2026-12-18",
+      "zh": "执行力不是独立存在的，它只是想明白这个动作的自然结果。",
+      "wrong": "Whatever the present is, didn't live on long. Is thinking the pretend to thinking, and all of the give up is the renew and apply the number is in.",
+      "correct": "Execution doesn't exist on its own; it's simply the natural result of thinking things through.",
+      "points": [
+        "「不是独立存在的」原句 Whatever the present is, didn't live on long 不成句，应为 doesn't exist on its own",
+        "「自然结果」= natural result，give up（放弃）不是",
+        "「想明白」= think it through；the pretend to thinking 不成词"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "独立存在",
+          "wrong": "Whatever the present is",
+          "correct": "exist on its own / exist independently",
+          "note": "独立存在 = exist on its own"
+        },
+        {
+          "zh": "自然结果",
+          "wrong": "give up",
+          "correct": "natural result",
+          "note": "give up = 放弃"
+        },
+        {
+          "zh": "想明白",
+          "wrong": "pretend to thinking",
+          "correct": "think it through",
+          "note": "think it through = 想明白、想透"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-28",
+      "date": "2026-12-18",
+      "zh": "而一切赞同和非最合，最朴素的解释就是：重复与内应用的次数不够，内化过程没有完成，大脑皮层沟回构建失败，应该建立的神经元关联不够强，以至于断掉了，回到了原本没有关联的状态。",
+      "wrong": "Don't enough the he knew the present. Didn't finish and bring the record can fight should build the reliance strong enough so that bring up a bring return the out of the didn't release the stronger.",
+      "correct": "And the simplest explanation for all the things that don't work out is this: there hasn't been enough repetition and application; the internalization process is unfinished; the cortical folds fail to form, and the neural connections that should have been built are not strong enough — so they break off, and you go back to the state of having no connection at all.",
+      "points": [
+        "中文这句里「赞同和非最合」疑似转写有误，按「做不到/不理想」理解：all the things that don't work out",
+        "「最朴素的解释」= the simplest explanation，原句没说出来",
+        "「重复与应用的次数不够」= not enough repetition and application，Don't enough the he knew the present 不成句",
+        "「大脑皮层沟回」= cortical folds；「神经元关联」说成 the reliance（依赖），应为 neural connections",
+        "「断掉了，回到原本没有关联的状态」= they break off and you go back to the state of having no connections"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "最朴素的解释",
+          "wrong": "（丢失）",
+          "correct": "the simplest explanation",
+          "note": "朴素 = simple / plain"
+        },
+        {
+          "zh": "大脑皮层沟回",
+          "wrong": "（丢失）",
+          "correct": "cortical folds",
+          "note": "cortex 皮层 → cortical；fold = 沟回"
+        },
+        {
+          "zh": "神经元关联",
+          "wrong": "the reliance",
+          "correct": "neural connections",
+          "note": "reliance 是「依赖」；neural = 神经的；connection = 关联"
+        },
+        {
+          "zh": "断掉",
+          "wrong": "bring return",
+          "correct": "break off / snap",
+          "note": "break off = 断掉"
+        },
+        {
+          "zh": "次数不够",
+          "wrong": "Don't enough",
+          "correct": "not enough repetition",
+          "note": "enough 要修饰名词：not enough + 名词"
         }
       ]
     }
