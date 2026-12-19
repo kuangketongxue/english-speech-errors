@@ -62,7 +62,7 @@ h1{font-size:26px;margin:0;letter-spacing:.5px}
   <div class="top">
     <div>
       <h1>错句本</h1>
-      <p class="sub">看中文 → 自己说/写英文 → 点开对答案。每天英文演讲里翻错的句子，按 1/3/7/16/35/60 天间隔复习。</p>
+      <p class="sub">看中文 → 自己说/写英文 → 点开对答案。每天英文演讲 + 原著阅读里翻错的句子，按 1/3/7/16/35/60 天间隔复习。</p>
     </div>
     <a class="back" href="https://github.com/kuangketongxue/english-speech-errors">GitHub ↗</a>
   </div>
@@ -75,6 +75,8 @@ h1{font-size:26px;margin:0;letter-spacing:.5px}
     <button data-f="all">全部</button>
     <button data-f="weak">没掌握</button>
     <button data-f="new">今日新增</button>
+    <button data-f="speech">英文演讲</button>
+    <button data-f="reading">原著阅读</button>
   </div>
 
   <div id="list"></div>
@@ -105,6 +107,8 @@ h1{font-size:26px;margin:0;letter-spacing:.5px}
     if (filter==='due') show = dueList();
     if (filter==='weak') show = weakList();
     if (filter==='new') show = items.filter(function(it){ return it.date===today(); });
+    if (filter==='speech') show = items.filter(function(it){ return (it.tags||[]).indexOf('原著阅读')<0; });
+    if (filter==='reading') show = items.filter(function(it){ return (it.tags||[]).indexOf('原著阅读')>=0; });
     show.sort(function(a,b){ return a.date<b.date?1:-1; });
 
     document.getElementById('stat').innerHTML =
@@ -120,10 +124,11 @@ h1{font-size:26px;margin:0;letter-spacing:.5px}
           (it.tags||[]).map(function(t){return '<span class="tag">'+t+'</span>';}).join('')+
           '<span class="state">第 '+(s.stage+1)+' 阶 · 下次 '+s.due+'</span></div>'+
         '<div class="zh">'+esc(it.zh)+'</div>'+
-        (it.wrong ? '<p class="mine"><i>你当时说的：</i>'+esc(it.wrong)+'</p>' : '')+
+        (it.wrong ? '<p class="mine"><i>'+((it.tags||[]).indexOf('原著阅读')>=0 ? '你当时翻的：' : '你当时说的：')+'</i>'+esc(it.wrong)+'</p>' : '')+
         '<button class="reveal-btn">显示正确英文</button>'+
         '<div class="answer"><div class="en">'+esc(it.correct)+'</div>'+
           ((it.points&&it.points.length)? '<ul class="points">'+it.points.map(function(p){return '<li>'+esc(p)+'</li>';}).join('')+'</ul>':'')+
+          ((it.words&&it.words.length)? '<ul class="points">'+it.words.map(function(w){return '<li><b>'+esc(w.zh||'')+'</b> '+(w.wrong?esc(w.wrong)+' → ':'')+'<b>'+esc(w.correct)+'</b>'+(w.note?' · '+esc(w.note):'')+'</li>';}).join('')+'</ul>':'')+
           '<div class="judge"><button class="ok">记住了</button><button class="no">没记住</button></div>'+
         '</div></div>';
     }).join('');
