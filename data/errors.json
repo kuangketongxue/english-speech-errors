@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-20",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -4281,6 +4281,124 @@
           "wrong": "Don't enough",
           "correct": "not enough repetition",
           "note": "enough 要修饰名词：not enough + 名词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-01",
+      "date": "2026-12-20",
+      "zh": "活在未来是必须的。事实上，我们不仅有办法活在未来，也必须活在未来。",
+      "wrong": "In fact, you not only have the idea to live in the future, and must go deep into how to live in the future.",
+      "correct": "Living in the future is not optional. In fact, we not only have the idea of living in the future — we must go deep into what it means to live there.",
+      "points": [
+        "【语法】not only...and 搭配错误，应为 not only...but (also)；【用词】have the idea to live 应为 have the idea of living（idea 后接 of doing）；【用词】must go deep into how to live 语义偏『如何活』，原意是『深入想清楚活在未来意味着什么』"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": []
+    },
+    {
+      "id": "2026-12-20-02",
+      "date": "2026-12-20",
+      "zh": "你现在对未来有一个预测，这个预测需要经过一段时间才能得到结果。",
+      "wrong": "You now have a practical plan for the future.The practical art needed takes a long time and can be provided by the internet.",
+      "correct": "You now have a prediction about the future, and it will take time before the result shows up.",
+      "points": [
+        "【单词没掌握好】prediction（预测）被说成 practical plan / practical art —— 完全不是一回事；原意是『预测需要时间验证』，不是『实践计划需要互联网提供』；【用词】future.The 缺空格；【语法】art needed can be provided by the internet 与原意无关，属理解层错"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "预测",
+          "wrong": "practical plan / practical art",
+          "correct": "prediction",
+          "note": "预测 = prediction；plan=计划、art=技艺，都不是『预测』"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-03",
+      "date": "2026-12-20",
+      "zh": "如果你现在已经笃信你的预测是正确的，就可以提前按照那个预测结果去行动、选择和思考。",
+      "wrong": "You have now ensured that your practical plan is certain, turning your present ideas into action, truth, and thinking.",
+      "correct": "If you are already confident that your prediction is correct, you can act, choose, and think in line with that predicted result in advance.",
+      "points": [
+        "【语法】ensured that...is certain 冗余；原意是『笃信』= are confident / convinced；【用词】turning into action, truth, and thinking 把『行动、选择、思考』错译成 truth（真相）；【语法】缺 if 条件从句，原句是条件句"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": []
+    },
+    {
+      "id": "2026-12-20-04",
+      "date": "2026-12-20",
+      "zh": "时间自顾自地流逝，而你终将走到那个结果出现的时刻，最终事实证明你的预测是正确的。",
+      "wrong": "Time is spent, and you ought to step forward to ensure the moment appears. In fact, the facts show and document that your practical plan is certain, because of your present action and truth.",
+      "correct": "Time passes on its own, and sooner or later you will reach the moment when that result appears — and in the end the facts will prove your prediction right.",
+      "points": [
+        "【单词没掌握好】『时间流逝』说成 Time is spent（时间被花费），应为 Time passes / Time flows on；【用词】ought to step forward to ensure 原意是『终将走到』= will reach，不是『应该前进以确保』；【用词】facts show and document 累赘，prove 即可；【语法】because of your present action and truth 与因果方向不符"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "时间流逝",
+          "wrong": "Time is spent",
+          "correct": "Time passes / Time flows on",
+          "note": "spend time 是『花时间做某事』，不及物表达时间流逝用 pass / go by"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-05",
+      "date": "2026-12-20",
+      "zh": "由于你提前按未来正确的结果去行动、选择和思考，所以在相当长的时间里，你生活中的一部分就是未来，这就是活在未来。",
+      "wrong": "The sure practical source in the long time is the part of your life living in the future.",
+      "correct": "Because you have been acting, choosing, and thinking in line with that correct future result in advance, for a long time to come a part of your life is already living in the future — and that is what living in the future means.",
+      "points": [
+        "【单词没掌握好】『相当长的时间里』说成 in the long time，应为 for a long time / over a considerable period；【语法】sure practical source is the part of your life living in the future 结构错乱，缺 because 因果连接"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "相当长的一段时间",
+          "wrong": "in the long time",
+          "correct": "for a long time / over a considerable period",
+          "note": "in the long time 不是英语惯用表达；for a long time 才表示持续一段时间"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-06",
+      "date": "2026-12-20",
+      "zh": "让思维上活在未来，让你的元认知活在未来。",
+      "wrong": "To let the thinking live in the future, in that part of your future, what is a must to do, and what shouldn't be done?",
+      "correct": "Let your thinking live in the future — let your metacognition live in the future. So, in that future you live in, what must you do, and what must you absolutely not do?",
+      "points": [
+        "【单词没掌握好】metacognition（元认知）完全没说出来——这是你反复错的第 3 次（⚠️ 重复词）；【语法】To let... 悬垂不定式后接问句，两个句子黏在一起；【用词】what is a must to do 不自然，应为 what must you do / what is a must-do"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "元认知",
+          "wrong": "（没说）",
+          "correct": "metacognition",
+          "note": "⚠️ 近 30 天第 3 次错（metacognition ×3）——必须记住：meta- 在前面，cognition 认知"
         }
       ]
     }
