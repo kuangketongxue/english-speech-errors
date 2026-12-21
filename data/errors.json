@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -4399,6 +4399,281 @@
           "wrong": "（没说）",
           "correct": "metacognition",
           "note": "⚠️ 近 30 天第 3 次错（metacognition ×3）——必须记住：meta- 在前面，cognition 认知"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-01",
+      "date": "2026-12-21",
+      "zh": "他们分不清上学和学习、信息和知识、知道和做到",
+      "wrong": "Something some part of people the of character is stupid, then detached the go to school and student and study the message and knowledge, and make it the distinctive person",
+      "correct": "Some people can't tell the difference between going to school and real learning, between information and knowledge, or between knowing and doing.",
+      "points": [
+        "detached 想表达「分不清」，英文要说 can't tell A from B 或 confuse A with B",
+        "message 是「一条消息」，泛指的「信息」用 information",
+        "「知道和做到」是 knowing and doing，不是 make it the distinctive person"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "分不清",
+          "wrong": "detached",
+          "correct": "can't tell A from B",
+          "note": "detach 是「使分离」，不表示「区分不清」"
+        },
+        {
+          "zh": "信息",
+          "wrong": "message",
+          "correct": "information",
+          "note": "message 指一条具体消息；泛指的「信息」用 information"
+        },
+        {
+          "zh": "知道和做到",
+          "wrong": "make it the distinctive person",
+          "correct": "knowing and doing",
+          "note": "整句意思跑偏，distinctive 是「有特色的」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-02",
+      "date": "2026-12-21",
+      "zh": "正确本身并没有太大价值",
+      "wrong": "If you write there is right, then the editors have no idea, no advantage.",
+      "correct": "Being right by itself carries little value.",
+      "points": [
+        "write 应为 are（语音转写把 are 听成 write）",
+        "editors 应为 others / everyone",
+        "「没有相对优势」是 no relative advantage，不是 no idea"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "大家",
+          "wrong": "the editors",
+          "correct": "everyone else / others",
+          "note": "editors 是「编辑」，与「大家」无关，属音近误选"
+        },
+        {
+          "zh": "相对优势",
+          "wrong": "no idea, no advantage",
+          "correct": "no relative advantage",
+          "note": "「相对」是 relative，缺了它整句逻辑就没了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-03",
+      "date": "2026-12-21",
+      "zh": "若你在正确的同时还能特立独行，那你就很可能有很大的价值",
+      "wrong": "If you write and can stand out others, then you will have a large advantage.",
+      "correct": "If you are right and also manage to stand out from the crowd, you are likely to hold real value.",
+      "points": [
+        "stand out 是不及物短语，接「比别人」必须加 from：stand out from others",
+        "「特立独行」用 stand out from the crowd 比 stand out others 地道"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "特立独行",
+          "wrong": "stand out others",
+          "correct": "stand out from the crowd",
+          "note": "stand out 后面接比较对象要加 from"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-04",
+      "date": "2026-12-21",
+      "zh": "真正能变现的是认知差异",
+      "wrong": "It can really be between making money. The distinction of practicality is that, in fact, having no idea and no truth makes it have deeper representation and higher practicality than others.",
+      "correct": "What actually turns into money is the gap in understanding.",
+      "points": [
+        "「变现」是 turn into money / monetize，不是 between making money",
+        "「认知差异」是 the gap in understanding / cognitive gap，不是 the distinction of practicality",
+        "原句把「没有想法和真相」写成了优点，意思整个反了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "变现",
+          "wrong": "between making money",
+          "correct": "turn into money / monetize",
+          "note": "between 是介词，不能当动词用"
+        },
+        {
+          "zh": "认知差异",
+          "wrong": "the distinction of practicality",
+          "correct": "the gap in understanding",
+          "note": "practicality 是「实用性」，与「认知」无关"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-05",
+      "date": "2026-12-21",
+      "zh": "知道本身作用不大，真正起作用的是比别人更有高度或更有深度的认知",
+      "wrong": "Having a large practical advantage really improves one more in practice.",
+      "correct": "Knowing alone counts for little; what really works is an understanding that is higher or deeper than other people's.",
+      "points": [
+        "原句只说了「有实用优势能提升实践」，把「知道作用不大」和「认知要有高度深度」两层都丢了",
+        "「比别人更有高度」用 higher or deeper than other people's，所有格不能省"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "高度",
+          "wrong": "(缺失)",
+          "correct": "higher",
+          "note": "height 作抽象「高度」时用 high 的比较级，不用 height"
+        },
+        {
+          "zh": "深度",
+          "wrong": "deeper representation",
+          "correct": "deeper understanding",
+          "note": "representation 是「表现/代表」，不是「认知深度」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-06",
+      "date": "2026-12-21",
+      "zh": "用行动刺激思考，用思考改良行动",
+      "wrong": "Use action to improve thinking, and use thinking to improve action.",
+      "correct": "Let action sharpen your thinking, and let thinking refine your action.",
+      "points": [
+        "意思对了，但两个 improve 连用显得平",
+        "「刺激」用 sharpen / spark，「改良」用 refine，比 improve 更准"
+      ],
+      "tags": [
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "刺激（思考）",
+          "wrong": "improve",
+          "correct": "sharpen / spark",
+          "note": "improve 是「变好」，「刺激」是「激发」，用 spark 更贴"
+        },
+        {
+          "zh": "改良",
+          "wrong": "improve",
+          "correct": "refine",
+          "note": "refine 强调「打磨、精细化」，比 improve 更贴合「改良」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-07",
+      "date": "2026-12-21",
+      "zh": "在行动中产生的思考不仅质量高、数量多，意外惊喜也特别多",
+      "wrong": "In action, thinking is not only critical. Large numbers and the funds, in fact, can really lead to a lot of thinking, many summaries, and much influence.",
+      "correct": "Thinking that happens in the middle of action is not only sharper and more plentiful — it also produces unexpected insights.",
+      "points": [
+        "not only 后面必须跟 but also，原句 not only critical 就断了",
+        "「意外惊喜」是 unexpected insights / pleasant surprises，不是 Large numbers and the funds",
+        "「质量高、数量多」是 sharper and more plentiful，不是 Large numbers"
+      ],
+      "tags": [
+        "语法",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "意外惊喜",
+          "wrong": "Large numbers and the funds",
+          "correct": "unexpected insights",
+          "note": "整段意思跑偏，funds 是「资金」，与「惊喜」无关"
+        },
+        {
+          "zh": "质量高、数量多",
+          "wrong": "Large numbers",
+          "correct": "sharper and more plentiful",
+          "note": "「质量」用 sharp（敏锐）而不是 large"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-08",
+      "date": "2026-12-21",
+      "zh": "很多想法、总结和灵感，若非处于行动之中，是不可能存在的",
+      "wrong": "If not actions, it is not impossible.",
+      "correct": "Many ideas, summaries and inspirations simply cannot exist unless you are in the middle of acting.",
+      "points": [
+        "双重否定用错：it is not impossible = 「不是不可能」= 可能，意思反了",
+        "「若非…是不可能存在的」英文用 cannot ... unless ...，比 if not 清楚"
+      ],
+      "tags": [
+        "语法"
+      ],
+      "words": []
+    },
+    {
+      "id": "2026-12-21-09",
+      "date": "2026-12-21",
+      "zh": "而这是那些疏于行动的人永远无法理解的",
+      "wrong": "In fact, their people didn't take action, which is not really forever to understand.",
+      "correct": "And that is something those who rarely act will never understand.",
+      "points": [
+        "「那些…的人」是 those who ...，不是 their people",
+        "「永远无法理解」是 will never understand，不是 is not really forever to understand",
+        "时态：这里讲一般规律，用一般现在时 will never understand，不用过去时"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "疏于行动的",
+          "wrong": "their people didn't take action",
+          "correct": "those who rarely act",
+          "note": "「疏于」是 rarely / seldom，不是 didn't"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-10",
+      "date": "2026-12-21",
+      "zh": "没有践行，就没有可变现的东西；没有行动中的思考，就没有真正有价值的认知升级；没有认知升级，就没有认知差异；没有足够的认知差异，就不可能白手起家",
+      "wrong": "No action cannot make money. Maybe they think that taking action doesn't really have the advantage to improve their thinking. But improved thinking is not just thinking; the distant thinking they have now cannot make them escape from being poor.",
+      "correct": "Without action there is nothing to turn into money; without thinking inside action there is no real upgrade of understanding; without that upgrade there is no gap in understanding; and without a wide enough gap, there is no way to build wealth from nothing.",
+      "points": [
+        "「没有 A 就没有 B」英文用 Without A, there is no B，不是 No A cannot B（双重否定会把意思反过来）",
+        "「白手起家」是 build wealth from nothing / start from scratch，不是 escape from being poor",
+        "「 distant thinking」不是「远距离的思考」，这里想说的是「脱离行动的思考」，用 thinking detached from action"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "白手起家",
+          "wrong": "escape from being poor",
+          "correct": "build wealth from nothing",
+          "note": "escape from being poor 是「逃离贫穷」，与「从零起步」不是一回事"
+        },
+        {
+          "zh": "脱离行动的思考",
+          "wrong": "distant thinking",
+          "correct": "thinking detached from action",
+          "note": "distant 是「距离远的」，抽象意义的「脱离」用 detached from"
         }
       ]
     }
