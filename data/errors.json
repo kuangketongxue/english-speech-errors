@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -4674,6 +4674,634 @@
           "wrong": "distant thinking",
           "correct": "thinking detached from action",
           "note": "distant 是「距离远的」，抽象意义的「脱离」用 detached from"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-01",
+      "date": "2026-12-23",
+      "zh": "生活中的每一个概念都需要审视、清理、升级，重新审视、重新清理、再次升级",
+      "wrong": "In life, I needed to get in shape, clean, improve, and renew.",
+      "correct": "Every concept in your life needs to be examined, cleaned up, and upgraded — examined again, cleaned up again, and upgraded once more.",
+      "points": [
+        "「生活中的每一个概念」= every concept in life；原句主语换成了 I，还用了过去式 needed，这里讲一般规律要用一般现在时 needs",
+        "「审视」是 examine / review，不是 get in shape（get in shape 是「健身、练出好身材」）",
+        "「升级」用 upgrade；improve 只是「改善」；「清理」对抽象概念用 clean up",
+        "三个「重新 / 再次」要翻出来：examined again, cleaned up again, upgraded once more"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "审视",
+          "wrong": "get in shape",
+          "correct": "examine / review",
+          "note": "get in shape 是「健身、练出好身材」，与「审视」无关"
+        },
+        {
+          "zh": "升级",
+          "wrong": "improve",
+          "correct": "upgrade",
+          "note": "improve 是「改善」，概念、系统「升级」用 upgrade"
+        },
+        {
+          "zh": "清理（抽象概念）",
+          "wrong": "clean",
+          "correct": "clean up",
+          "note": "clean 是打扫卫生，抽象概念用 clean up"
+        },
+        {
+          "zh": "重新 / 再次",
+          "wrong": "renew",
+          "correct": "again / once more",
+          "note": "renew 是「续期、更新（合同/证件/精力）」，重新审视用 examined again"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-02",
+      "date": "2026-12-23",
+      "zh": "朋友就是那些愿意与我交往并且我也钦佩的人",
+      "wrong": "The friend is used to making friends with me, and I admired the friend.",
+      "correct": "A friend is someone who is willing to associate with me and whom I also admire.",
+      "points": [
+        "「愿意做某事」是 be willing to do；be used to doing 是「习惯于做某事」，意思跑偏",
+        "「朋友就是那些…的人」是泛指，用 A friend is someone who ...，不用特指的 The friend",
+        "「我也钦佩的人」是定语从句 whom I also admire；时态用一般现在时 admire，不用过去式",
+        "「与…交往」用 associate with me；make friends with 是「交朋友」那个瞬间动作"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "愿意（做某事）",
+          "wrong": "is used to",
+          "correct": "be willing to",
+          "note": "be used to doing = 习惯于；be willing to do 才是「愿意」"
+        },
+        {
+          "zh": "与…交往",
+          "wrong": "making friends with me",
+          "correct": "associate with me",
+          "note": "make friends with 是「交朋友」的一次性动作，持续交往用 associate with"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-03",
+      "date": "2026-12-23",
+      "zh": "朋友就是那些愿意我花时间和精力与之共同做成至少一件事的人",
+      "wrong": "I needed to spend time and be confident to do the only last thing, and help different things to improve and grow.",
+      "correct": "Friends are those with whom I am willing to spend time and energy to accomplish at least one thing together.",
+      "points": [
+        "「精力」是 energy；confident 是「自信的」，音近听岔了",
+        "「至少一件事」是 at least one thing；the only last thing 是「唯一最后的事」，意思不对",
+        "主语仍是「朋友」：those with whom I am willing to spend time ... to accomplish ... together",
+        "「做成」用 accomplish / get done，不是 do；「共同」together 要补出来"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "精力",
+          "wrong": "confident",
+          "correct": "energy",
+          "note": "confident 是「自信的」（形容词），精力是 energy"
+        },
+        {
+          "zh": "至少",
+          "wrong": "the only last",
+          "correct": "at least",
+          "note": "at least = 至少；the last thing = 最后 / 最不可能的事"
+        },
+        {
+          "zh": "做成 / 完成",
+          "wrong": "do",
+          "correct": "accomplish / get done",
+          "note": "do 太泛，「共同做成至少一件事」用 accomplish one thing together"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-04",
+      "date": "2026-12-23",
+      "zh": "友情中最有价值的部分来自于各自的成长或者共同成长",
+      "wrong": "The friend is the most valued part from others, and call other.",
+      "correct": "The most valuable part of friendship comes from each person's growth or from growing together.",
+      "points": [
+        "「友情」是 friendship，不是 the friend（朋友这个人）",
+        "「有价值的」是 valuable；valued 是「被重视的」",
+        "「各自的成长或者共同成长」comes from individual growth or growing together —— 原句把「成长 growth」整个丢了",
+        "「来自于」用 comes from，不是 from others"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "友情",
+          "wrong": "the friend",
+          "correct": "friendship",
+          "note": "加 -ship 才是「友情（关系）」，the friend 指「那个朋友」"
+        },
+        {
+          "zh": "有价值的",
+          "wrong": "valued",
+          "correct": "valuable",
+          "note": "valued = 被重视的；valuable = 有价值的"
+        },
+        {
+          "zh": "成长（名词）",
+          "wrong": "（没说）",
+          "correct": "growth",
+          "note": "grow 是动词，作名词用 growth（已错 2 次）"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-05",
+      "date": "2026-12-23",
+      "zh": "一技之长、追求进步、真诚热情、用行动道歉的人，遇到一个就要珍惜一个",
+      "wrong": "If the other one to friend with her wife, I...it will make with us. If he didn't make her wife, it will shape why you think the friend is all the time to make the relationship relax the town. He don't good of his wife. Why did you can good for you? It was stupid.",
+      "correct": "People who have a skill, pursue progress, are sincere and warm, and apologize through their actions — when you meet one, cherish that person.",
+      "points": [
+        "这一段英文（wife / stupid …）和中文原意对不上，按语音转写噪声 / 临场跑偏处理，不逐词改",
+        "「一技之长」= a skill / a specialty；「追求进步」= pursue progress",
+        "「真诚热情」= sincere and warm；「用行动道歉」= apologize through their actions",
+        "「遇到一个就要珍惜一个」= cherish the one you meet"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "一技之长",
+          "wrong": "（没说）",
+          "correct": "a skill / a specialty",
+          "note": "「一技之长」= 一门拿得出手的本领"
+        },
+        {
+          "zh": "追求进步",
+          "wrong": "（没说）",
+          "correct": "pursue progress",
+          "note": "pursue = 追求，progress = 进步"
+        },
+        {
+          "zh": "真诚热情",
+          "wrong": "（没说）",
+          "correct": "sincere and warm",
+          "note": "sincere 真诚的，warm 热情的"
+        },
+        {
+          "zh": "珍惜",
+          "wrong": "（没说）",
+          "correct": "cherish / value",
+          "note": "cherish = 珍视、珍惜；遇到一个珍惜一个 cherish the one you meet"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-06",
+      "date": "2026-12-23",
+      "zh": "只有少数人在发现自己不小心犯错之后，会马上用嘴道歉，然后随之开始用行动弥补，直至一切恢复原状，甚至比原来更好",
+      "wrong": "It will to see what he do a friendship to secure, to pressure the improve and secret, and useful use the action to apologize the people, make one and delicious ones. Only small people to find, if you committed unusual, must surely to apologize, and use the action to apologize to make up for. So far wonderful to make a reaction, and more beautiful, and better.",
+      "correct": "Only a few people, after realizing they accidentally made a mistake, immediately apologize with words and then start to make up for it with actions, until everything is back to normal — or even better than before.",
+      "points": [
+        "「只有少数人」是 only a few people，不是 only small people（small people 是小个子 / 小人物）",
+        "「不小心犯错」= accidentally make a mistake；原句 committed unusual 不成搭配（commit 后面要跟 crime / mistake 这类名词）",
+        "「用嘴道歉」= apologize with words；apologize 不带人作宾语，要说 apologize to someone",
+        "「用行动弥补」= make up for it with actions（make up for = 弥补）",
+        "「恢复原状」= be back to normal / be restored；「甚至比原来更好」= even better than before"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "少数人",
+          "wrong": "small people",
+          "correct": "a few people / only a few",
+          "note": "small people 是小个子 / 小人物，「少数人」是 a few people"
+        },
+        {
+          "zh": "不小心犯错",
+          "wrong": "committed unusual",
+          "correct": "accidentally make a mistake",
+          "note": "commit 要接 crime / mistake 等名词，unusual 是形容词不能当宾语"
+        },
+        {
+          "zh": "用嘴道歉",
+          "wrong": "apologize the people",
+          "correct": "apologize with words / apologize to someone",
+          "note": "apologize 不带人作宾语，要说 apologize to sb；「用嘴」= with words"
+        },
+        {
+          "zh": "用行动弥补",
+          "wrong": "use the action to apologize to make up for",
+          "correct": "make up for it with actions",
+          "note": "「用行动」= with actions，不用 use the action"
+        },
+        {
+          "zh": "恢复原状",
+          "wrong": "make a reaction",
+          "correct": "be back to normal / be restored",
+          "note": "reaction 是「反应」，不是「恢复」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-07",
+      "date": "2026-12-23",
+      "zh": "在我们身体里有若干个自我——黑马、白马、骑手",
+      "wrong": "In our body, have more ourselves, the black house, the world house, and the reader we used to go with them.",
+      "correct": "Inside each of us there are several selves — the black horse, the white horse, and the rider.",
+      "points": [
+        "「有若干个自我」用 there are several selves（self 的复数是 selves）；不能写 have more ourselves",
+        "「黑马、白马、骑手」= the black horse, the white horse, the rider —— 原句 house / reader 是语音转写把 horse、rider 听岔了，不算你的用词错误，但心情要记牢 horse / rider 这两个词",
+        "「在我们身体里」= Inside us / Inside our body"
+      ],
+      "tags": [
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "若干个自我",
+          "wrong": "more ourselves",
+          "correct": "several selves",
+          "note": "self 的复数是 selves；「若干个」用 several，不是 more"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-08",
+      "date": "2026-12-23",
+      "zh": "我们要和自己共同成长，一个不能落下，相互陪伴、相互容忍、相互促进、相互鼓励",
+      "wrong": "One cannot a car down, accompanied with a reduce ourselves, and improve and practice.",
+      "correct": "We need to grow together with these selves — not one can be left behind — accompanying, tolerating, encouraging, and pushing each other forward.",
+      "points": [
+        "「一个不能落下」= not one can be left behind / none of them can be left out",
+        "「相互陪伴」= accompany each other；「相互容忍」= tolerate each other（reduce 是「减少」）",
+        "「相互鼓励」= encourage each other（practice 是「练习」）",
+        "「相互促进」= push each other forward / spur each other on；「共同成长」grow together with ..."
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "容忍",
+          "wrong": "reduce",
+          "correct": "tolerate / put up with",
+          "note": "reduce 是「减少」；容忍是 tolerate"
+        },
+        {
+          "zh": "鼓励",
+          "wrong": "practice",
+          "correct": "encourage",
+          "note": "practice 是「练习」；鼓励是 encourage"
+        },
+        {
+          "zh": "促进",
+          "wrong": "improve",
+          "correct": "push each other forward",
+          "note": "「相互促进」= push each other forward / spur each other on"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-09",
+      "date": "2026-12-23",
+      "zh": "通过各种各样的手段与方法，让自己的战车越来越强，让自己的操作系统越来越高效，逐步进入另一个镜像世界",
+      "wrong": "Ourselves, and through all the wise, let the car be stronger and make the scientists' accommodation more infectious into the other world.",
+      "correct": "Through all kinds of means and methods, make your chariot stronger and stronger and your operating system more and more efficient, gradually entering another mirror world.",
+      "points": [
+        "「各种各样的手段与方法」= all kinds of means and methods（wise 是形容词「明智的」，这里是 ways 被转写听岔了）",
+        "「战车」= chariot（你已经两次写成 car —— car 是汽车）",
+        "「操作系统」= operating system；「高效」= efficient（infectious 是「传染性的」，音近听岔）",
+        "「镜像世界」= mirror world；the other world 是「另一个世界 / 阴间」",
+        "「逐步进入」= gradually enter，gradually 要补出来"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "战车",
+          "wrong": "car",
+          "correct": "chariot",
+          "note": "car 是汽车；「黑马白马骑手」这个比喻里的战车是 chariot（已错 2 次）"
+        },
+        {
+          "zh": "操作系统",
+          "wrong": "scientists' accommodation",
+          "correct": "operating system",
+          "note": "「操作系统」= operating system"
+        },
+        {
+          "zh": "高效",
+          "wrong": "infectious",
+          "correct": "efficient",
+          "note": "infectious 是「传染性的」，高效是 efficient"
+        },
+        {
+          "zh": "手段与方法",
+          "wrong": "wise",
+          "correct": "means and methods",
+          "note": "wise 是「明智的」形容词，这里是 ways 听岔了"
+        },
+        {
+          "zh": "镜像世界",
+          "wrong": "the other world",
+          "correct": "mirror world",
+          "note": "「镜像世界」= mirror world"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-10",
+      "date": "2026-12-23",
+      "zh": "甚至可以在两个对立的镜像世界之间自由穿梭。学习事实上是对自己的投资",
+      "wrong": "Even through liberty in the world, the learning effect is to invest yourself.",
+      "correct": "You can even move freely between two opposite mirror worlds. Learning is, in fact, an investment in yourself.",
+      "points": [
+        "「自由穿梭」= move freely / shuttle freely between；liberty 是名词「自由（权）」，不能这样接 through",
+        "「两个对立的镜像世界之间」= between two opposite mirror worlds",
+        "「学习是对自己的投资」= Learning is an investment in yourself（用名词 investment，不是动词 invest yourself）",
+        "「事实上」= in fact"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "在…之间自由穿梭",
+          "wrong": "liberty in the world",
+          "correct": "move freely between ...",
+          "note": "liberty 是名词「自由」；穿梭用 move / shuttle freely between"
+        },
+        {
+          "zh": "投资（名词）",
+          "wrong": "invest yourself",
+          "correct": "an investment in yourself",
+          "note": "be an investment in yourself；invest 是动词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-11",
+      "date": "2026-12-23",
+      "zh": "一切投资活动都一样，长期投资永远是最靠谱的策略",
+      "wrong": "Other activities are all common; the Stanford investment is all fast, using a combination station.",
+      "correct": "All investment activities are the same: long-term investing is always the most reliable strategy.",
+      "points": [
+        "「一切投资活动」= all investment activities，不是 other activities（其他活动）",
+        "「长期投资」= long-term investing（the long term 已错 2 次）",
+        "「最靠谱的」= the most reliable，不是 fast（fast 是「快」）",
+        "「策略」= strategy（已错 2 次）；combination station 不成词"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "长期投资",
+          "wrong": "the Stanford investment",
+          "correct": "long-term investing",
+          "note": "长期 = the long term / long-term；Stanford 是斯坦福大学"
+        },
+        {
+          "zh": "靠谱的 / 可靠的",
+          "wrong": "fast",
+          "correct": "reliable",
+          "note": "fast 是「快」；靠谱用 reliable / dependable"
+        },
+        {
+          "zh": "策略",
+          "wrong": "combination station",
+          "correct": "strategy",
+          "note": "策略 = strategy（已错 2 次）"
+        },
+        {
+          "zh": "一切投资活动",
+          "wrong": "other activities",
+          "correct": "all investment activities",
+          "note": "投资活动 = investment activities"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-12",
+      "date": "2026-12-23",
+      "zh": "退休其实是计划经济时代的遗留概念，早就应该从你的操作系统里删掉",
+      "wrong": "The retail is over the planned economic areas. The concern, or should you delete from your scientists?",
+      "correct": "Retirement is actually a leftover concept from the era of the planned economy and should have been deleted from your operating system long ago.",
+      "points": [
+        "「退休」= retirement；retail 是「零售」",
+        "「计划经济时代的遗留概念」= a leftover concept from the era of the planned economy（era 时代，不是 areas 地区；leftover 遗留的）",
+        "「概念」= concept；concern 是「担忧」",
+        "「早就应该删掉」= should have been deleted long ago（should have done = 本应该却没做）",
+        "「操作系统」= operating system（scientists 又是它被听岔）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "退休",
+          "wrong": "retail",
+          "correct": "retirement",
+          "note": "retail 是「零售」；退休是 retirement"
+        },
+        {
+          "zh": "遗留概念",
+          "wrong": "over the planned ... areas",
+          "correct": "a leftover concept",
+          "note": "leftover 遗留的；概念 concept，不是 concern（担忧）"
+        },
+        {
+          "zh": "时代",
+          "wrong": "areas",
+          "correct": "era",
+          "note": "era 时代；areas 是地区"
+        },
+        {
+          "zh": "早就应该（被删掉）",
+          "wrong": "should you delete",
+          "correct": "should have been deleted long ago",
+          "note": "should have done = 本应该；被动 should have been deleted"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-13",
+      "date": "2026-12-23",
+      "zh": "脑子里有个没必要存在的概念，要多耽误事有多耽误事",
+      "wrong": "The brain has no music concert, which is useful to me by the secret.",
+      "correct": "An unnecessary concept in your head can hold you back more than you can imagine.",
+      "points": [
+        "「没必要存在的概念」= an unnecessary concept（unnecessary 没必要的，concept 概念；你那边转写成了 music concert）",
+        "「要多耽误事有多耽误事」= it can hold you back more than you can imagine / it wastes an awful lot of your time",
+        "useful 是「有用」，这里意思正好说反了；by the secret 不成短语"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "没必要的概念",
+          "wrong": "no music concert",
+          "correct": "unnecessary concept",
+          "note": "unnecessary = 不必要的；concept = 概念"
+        },
+        {
+          "zh": "耽误事 / 拖后腿",
+          "wrong": "useful",
+          "correct": "hold you back / waste your time",
+          "note": "原句 useful 是「有用」，意思正好说反了"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-14",
+      "date": "2026-12-23",
+      "zh": "在买到可维持长期增长率的可增值资产之前，一直握着不动最重要。你自己就是你能买到最便宜、最有可能保持长期增长率的可增值资产",
+      "wrong": "The go from the station is all hold on. The hold is most important. You sell is you can buy the most cheerful, most can hold on the Grayson.",
+      "correct": "Before you buy an appreciating asset that can sustain a long-term growth rate, the most important thing is to keep holding on and not move. You yourself are the cheapest appreciating asset you can buy and the one most likely to keep a long-term growth rate.",
+      "points": [
+        "「可增值资产」= an appreciating asset（appreciate 除了感激、欣赏，还有「升值」义）",
+        "「可维持长期增长率」= sustain a long-term growth rate（growth rate 已错 2 次；Grayson 是 growth rate 听岔）",
+        "「握着不动」= keep holding on and not move / hold steady",
+        "「你自己」= yourself，不是 you sell（sell 是卖）",
+        "「最便宜的」= the cheapest，不是 the most cheerful（cheerful 是高兴的）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "可增值资产",
+          "wrong": "the most cheerful ... Grayson",
+          "correct": "an appreciating asset",
+          "note": "appreciate 还有「升值」义；可增值资产 = appreciating asset"
+        },
+        {
+          "zh": "长期增长率",
+          "wrong": "Grayson",
+          "correct": "a long-term growth rate",
+          "note": "增长率 = growth rate（已错 2 次），growth 成长 + rate 比率"
+        },
+        {
+          "zh": "最便宜的",
+          "wrong": "the most cheerful",
+          "correct": "the cheapest",
+          "note": "cheerful 是高兴的，cheap 便宜的"
+        },
+        {
+          "zh": "可维持",
+          "wrong": "can hold on",
+          "correct": "sustain",
+          "note": "sustain = 维持、持续"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-15",
+      "date": "2026-12-23",
+      "zh": "要牢牢握住，要牢牢抓住，坚决不放",
+      "wrong": "In the logic, should the hold on and the never.",
+      "correct": "Hold on tight, grasp it firmly, and never let go.",
+      "points": [
+        "「牢牢握住 / 牢牢抓住」= hold on tight / grasp it firmly",
+        "「坚决不放」= never let go",
+        "原句 In the logic 不成句，hold on 是动词短语不能加 the"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "牢牢抓住",
+          "wrong": "the hold on",
+          "correct": "hold on tight / grasp firmly",
+          "note": "hold on 是动词短语，前面不加 the；牢牢地 = tight / firmly"
+        },
+        {
+          "zh": "坚决不放",
+          "wrong": "the never",
+          "correct": "never let go",
+          "note": "「放」= let go；never let go 永不放手"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-16",
+      "date": "2026-12-23",
+      "zh": "成长率由你自己控制，且成本为零。在哪里找到这么好的可增值资产？怎么敢做短线？哪里还有退路可退？",
+      "wrong": "To find out the presence in your accommodation, and the money light is zero, where can you find out the good and useful presenter? What can you do about the short life? Where can the work be retail?",
+      "correct": "The growth rate is controlled by you, and the cost is zero. Where can you find such a good appreciating asset? How dare you trade short-term? Where is there any way out?",
+      "points": [
+        "「成长率由你自己控制」= the growth rate is controlled by you（presence 是「存在 / 出席」，accommodation 是「住宿」，都不对）",
+        "「成本为零」= the cost is zero（money light 是听岔）",
+        "「可增值资产」= appreciating asset（presenter 是「主讲人 / 主持人」，又是听岔）",
+        "「做短线」= trade short-term（short-term trading 短线交易），不是 short life（短命）",
+        "「退路」= way out / retreat（retail 是零售，retreat 才是退路）"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "成长率",
+          "wrong": "presence",
+          "correct": "growth rate",
+          "note": "「成长率」= growth rate（已错 2 次）"
+        },
+        {
+          "zh": "成本为零",
+          "wrong": "money light is zero",
+          "correct": "the cost is zero",
+          "note": "成本 = cost"
+        },
+        {
+          "zh": "做短线",
+          "wrong": "about the short life",
+          "correct": "trade short-term",
+          "note": "短线（交易）= short-term trading；short life 是「短命」"
+        },
+        {
+          "zh": "退路",
+          "wrong": "retail",
+          "correct": "a way out / retreat",
+          "note": "retail 是零售；retreat 是退路 / 撤退"
+        },
+        {
+          "zh": "由…控制",
+          "wrong": "in your accommodation",
+          "correct": "be controlled by you",
+          "note": "control 控制；accommodation 是住宿"
         }
       ]
     }
