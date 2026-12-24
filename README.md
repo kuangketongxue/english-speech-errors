@@ -4,7 +4,7 @@
 这个仓库就是这份错句本的**原始数据 + 在线复习页**，开源出来给同样在练英文口述的人参考。
 
 - 在线复习页：<https://kuangketongxue.github.io/english-speech-errors/>
-- 原始数据：`data/errors.json`（180 条错句 / 389 个未掌握的词，2026-11-29 起持续更新）
+- 原始数据：`data/errors.json`（188 条错句 / 409 个未掌握的词，2026-11-29 起持续更新）
 - 表格版：`exports/errors.csv`（Excel / 飞书 / Notion 直接导入）
 
 > 中文说明在下面，English summary at the bottom.
@@ -90,7 +90,7 @@ MIT。数据随便用、改、再分发，注明来源就行。
 
 ## English summary
 
-A public corpus of my daily spoken-English errors: each entry keeps the Chinese original I meant, the English I actually said, the corrected version, and the specific words I failed to recall. 180 entries, updated daily-ish since 2026-11-29.
+A public corpus of my daily spoken-English errors: each entry keeps the Chinese original I meant, the English I actually said, the corrected version, and the specific words I failed to recall. 188 entries, updated daily-ish since 2026-11-29.
 
 The point of publishing it: the *pattern* is more useful than any single correction. Most of my errors are abstract Chinese nouns (growth, grievance, adversity) that I simply skip when I don't have the English word — not grammar failures.
 
