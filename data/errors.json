@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-18",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -4281,6 +4281,280 @@
           "wrong": "Don't enough",
           "correct": "not enough repetition",
           "note": "enough 要修饰名词：not enough + 名词"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-29",
+      "date": "2026-12-18",
+      "zh": "它建在圣莫尼卡山脉一道狭窄的山脊上，几乎每个方向都能看到壮观的景色——唯独脚下那条高速公路例外，堵起车来一辆挨一辆，绵延好几英里不断。",
+      "wrong": "建立在一个极小的地方。这个中心提供了一个很好的视角，可以观察最近的每一个方向，除了高速路上那些 bumper 接着 bumper 一直连到结尾的景象。",
+      "correct": "Built atop the thin spine of the Santa Monica Mountains, the Center offers spectacular views in nearly every direction, except for the freeway below—which is bumper-to-bumper for miles on end.",
+      "points": [
+        "spine 是「山脊」，不是「极小的地方」，thin 是「窄」",
+        "nearly（几乎）看成 nearest（最近的）",
+        "spectacular（壮观的）漏译",
+        "for miles on end = 绵延好几英里，不是「连到结尾」"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "山脊",
+          "wrong": "极小的地方",
+          "correct": "thin spine",
+          "note": "spine 本义脊柱，地理上指又窄又长的山脊"
+        },
+        {
+          "zh": "几乎",
+          "wrong": "最近的",
+          "correct": "nearly",
+          "note": "nearly 与 nearest 只差两个字母"
+        },
+        {
+          "zh": "绵延好几英里",
+          "wrong": "一直连到结尾",
+          "correct": "for miles on end",
+          "note": "on end = 连续不断"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-30",
+      "date": "2026-12-18",
+      "zh": "2018 年，洛杉矶连续第六年拿下一个名不副实的「荣誉」：全球交通最瘫痪的大都市。",
+      "wrong": "当然，它也是在 2018 年，这 60 个级联 lost 挣得了 double 荣誉，大量的荣誉，作为世界上最 good lodge。",
+      "correct": "In 2018, for the sixth straight year, Los Angeles earned the dubious honor of being the most gridlocked metropolis in the world",
+      "points": [
+        "sixth（第六）看成 sixty（60）",
+        "straight 是「连续的」，不是「级联」",
+        "dubious（名不副实的）看成 double",
+        "gridlocked（交通瘫痪的）看成 good lodge",
+        "metropolis（大都市）漏译"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "第六",
+          "wrong": "60",
+          "correct": "sixth",
+          "note": "序数词与基数词看错"
+        },
+        {
+          "zh": "连续的",
+          "wrong": "级联",
+          "correct": "straight",
+          "note": "for the sixth straight year = 连续第六年"
+        },
+        {
+          "zh": "名不副实的",
+          "wrong": "double（双倍）",
+          "correct": "dubious",
+          "note": "dubious honor 是反语：不光彩的「荣誉」"
+        },
+        {
+          "zh": "交通完全瘫痪的",
+          "wrong": "good lodge",
+          "correct": "gridlocked",
+          "note": "gridlock = 车流彻底锁死"
+        },
+        {
+          "zh": "大都市",
+          "wrong": "（漏译）",
+          "correct": "metropolis",
+          "note": "城市名前的最高级修饰对象"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-31",
+      "date": "2026-12-18",
+      "zh": "不过转机可能正在路上。",
+      "wrong": "在现在的交通状况下，每年都要有两个半工作周堵在交通上，这可能就是他们在路上花费的时间。",
+      "correct": "Yet help may be on its way.",
+      "points": [
+        "整句翻反：Yet 是转折，不是「在…状况下」",
+        "on its way = 正在路上、即将到来，不是「在路上花费的时间」",
+        "重复了上一句的「两个半工作周」，原文没有这句"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "正在路上、即将到来",
+          "wrong": "在路上花费的时间",
+          "correct": "on its way",
+          "note": "help may be on its way = 转机可能正在路上"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-32",
+      "date": "2026-12-18",
+      "zh": "2018 年 5 月，Skirball 中心成了 Uber Elevate 的原点——这家打车公司要根治堵车的激进计划：他们的第二届年度飞行汽车大会。",
+      "wrong": "在 2018 年 5 月，Stick by 公司从零在 urban event 进化为 readshaper 公司 radical。他们有一个解决公路问题的计划，在第二年，他们的飞行汽车 inside 在 cycle by 的 get 屏幕上展示了一个晚上，点缀着星星。",
+      "correct": "In May 2018, the Skirball Center was ground zero for Uber Elevate, the ridesharing company's radical plan for solving this traffic: their second annual flying car conference.",
+      "points": [
+        "Skirball 是场馆专名，翻成 Stick by",
+        "ground zero = 原点/震中，不是「从零」",
+        "Uber Elevate 是项目名，看成 urban event",
+        "ridesharing（拼车）看成 readshaper",
+        "second annual = 第二届年度，不是「在第二年」"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "斯吉尔球（场馆专名）",
+          "wrong": "Stick by 公司",
+          "correct": "Skirball",
+          "note": "专名按音译保留"
+        },
+        {
+          "zh": "原点、震中",
+          "wrong": "从零",
+          "correct": "ground zero",
+          "note": "本义核爆零点，引申为「事件的原点」"
+        },
+        {
+          "zh": "Uber 飞行汽车项目名",
+          "wrong": "urban event",
+          "correct": "Uber Elevate",
+          "note": "Uber 看成 urban，Elevate 看成 event"
+        },
+        {
+          "zh": "拼车、共享出行",
+          "wrong": "readshaper",
+          "correct": "ridesharing",
+          "note": "ride 出行 + sharing 共享"
+        },
+        {
+          "zh": "第二届年度",
+          "wrong": "在第二年",
+          "correct": "second annual",
+          "note": "annual 作名词指「年度活动」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-33",
+      "date": "2026-12-18",
+      "zh": "云朵之下，场内只剩下站的位置。",
+      "wrong": "云朵下面站着一个屋里。",
+      "correct": "Beneath the clouds, it was standing room only.",
+      "points": [
+        "standing room only 是固定说法：只有站位、人满为患",
+        "it was 是「场内是…」，不是「站着一个屋里」"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "只有站位、人满为患",
+          "wrong": "站着一个屋里",
+          "correct": "standing room only",
+          "note": "standing room = 站位"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-34",
+      "date": "2026-12-18",
+      "zh": "这场活动吸引了一群三教九流的权力精英：CEO、企业家、建筑师、设计师、技术专家、风险投资人、政府官员和房地产大亨。总共近千人，穿着从华尔街的光鲜一路到永远休闲的「便装周五」，所有人聚在一起，见证一个新行业的诞生。",
+      "wrong": "只有这个活动已经吸引了很多人：CEO、企业家、成功人士、设计师、技术工程师，还有风险投资人、政府部门以及房地产大亨。大家穿着讲究（dressed well in trip slide），很多人过来，所有人聚集在一起目睹这个新工业、新产业的诞生。",
+      "correct": "The event had attracted a motley crew of the power elite: CEOs, entrepreneurs, architects, designers, technologists, venture capitalists, government officials, and real estate magnates. Nearly a thousand in total, dressed in everything from Wall Street slick to eternally casual Friday, all gathered to witness the birth of a new industry.",
+      "points": [
+        "motley crew（杂牌军）和 power elite（权力精英）都漏了",
+        "名单漏 architects（建筑师），多出原文没有的「成功人士」",
+        "officials（官员）翻成「部门」",
+        "Nearly a thousand（近千人）这个数字漏掉",
+        "Wall Street slick to eternally casual Friday 是写穿着跨度极大，不是笼统「穿着讲究」",
+        "industry 单数被拆成「新工业、新产业」"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "杂牌军、三教九流",
+          "wrong": "（漏译）",
+          "correct": "motley crew",
+          "note": "motley 杂色的，带调侃语气"
+        },
+        {
+          "zh": "权力精英",
+          "wrong": "（漏译）",
+          "correct": "power elite",
+          "note": "elite = 精英"
+        },
+        {
+          "zh": "官员（指人）",
+          "wrong": "部门",
+          "correct": "government officials",
+          "note": "official 作名词指人"
+        },
+        {
+          "zh": "光鲜",
+          "wrong": "（漏译）",
+          "correct": "Wall Street slick",
+          "note": "slick 作名词指光鲜精致的一类打扮"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-35",
+      "date": "2026-12-18",
+      "zh": "为大会开场的是 Jeff Holden——Uber 的（现已离职的）首席产品官。他一头棕色卷发，穿一件灰色的 Uber Air Polo 衫，一副少年气的模样，与他在这件事里真正的角色形成反差。",
+      "wrong": "Kido 踢了这个会议，John 本人——这位现在的人、前面的首席主席之类的生产官员，找上了舞台，伴随着他的褐色领带和 governships 提示。",
+      "correct": "To kick off the conference, Jeff Holden, Uber's (now former) chief product officer, took the stage. With curly brown hair and a gray Uber Air polo shirt, Holden had a boyish demeanor that belied his actual role in the affair.",
+      "points": [
+        "to kick off = 为…开场，看成 Kido 踢",
+        "Jeff Holden 只剩「John」",
+        "chief product officer = 首席产品官",
+        "curly brown hair（棕色卷发）翻成「褐色领带」，张冠李戴",
+        "a gray Uber Air polo shirt 整块漏",
+        "boyish demeanor that belied his actual role 翻成「governships 提示」"
+      ],
+      "tags": [
+        "原著阅读",
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "为…开场",
+          "wrong": "Kido 踢",
+          "correct": "to kick off",
+          "note": "足球开球引申为「开始」"
+        },
+        {
+          "zh": "首席产品官（CPO）",
+          "wrong": "首席主席之类的生产官员",
+          "correct": "chief product officer",
+          "note": "officer 在公司职衔里指高管"
+        },
+        {
+          "zh": "举止、神态",
+          "wrong": "governships 提示",
+          "correct": "boyish demeanor",
+          "note": "demeanor = 举止、神态"
+        },
+        {
+          "zh": "与…不符、掩盖了",
+          "wrong": "（漏译）",
+          "correct": "belied",
+          "note": "his boyish demeanor belied his role = 外表与真实角色形成反差"
         }
       ]
     },
