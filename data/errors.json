@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-24",
   "items": [
     {
       "id": "2026-11-29-01",
@@ -5576,6 +5576,262 @@
           "wrong": "in your accommodation",
           "correct": "be controlled by you",
           "note": "control 控制；accommodation 是住宿"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-01",
+      "date": "2026-12-24",
+      "zh": "起步时最重要的是什么？",
+      "wrong": "What is the most important in the begin line?",
+      "correct": "What is the most important thing when you start?",
+      "points": [
+        "begin 是动词，名词是 beginning；「起步」= when you start / at the beginning",
+        "begin line 不是英语表达，不是「起点线」"
+      ],
+      "tags": [
+        "用词/拼写"
+      ],
+      "words": []
+    },
+    {
+      "id": "2026-12-24-02",
+      "date": "2026-12-24",
+      "zh": "最少必要知识：当需要获得某项技能的时候，一定要想办法在最短的时间里弄清楚都有哪些最少必要知识，迅速掌握它们。",
+      "wrong": "To know the last necessary knowledge when needed to acquire more technology is a must to make on the last time, to make out of the world is the most last and master knowledge.",
+      "correct": "The minimum necessary knowledge: whenever you need to acquire a skill, you must find out, in the shortest possible time, what the minimum necessary knowledge for it is, and master it quickly.",
+      "points": [
+        "「最少」= minimum，不是 last（最后）",
+        "「某项技能」= a skill；technology 是科技/技术，范围过大",
+        "「最短的时间」= the shortest possible time；last time 是「上次」",
+        "「迅速掌握它们」漏了「迅速」，且 master 不能当形容词"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "最少",
+          "wrong": "last",
+          "correct": "minimum / minimal",
+          "note": "last = 最后；minimum necessary knowledge 是固定说法（MNK）"
+        },
+        {
+          "zh": "某项技能",
+          "wrong": "more technology",
+          "correct": "a skill",
+          "note": "technology 是科技、技术体系，不指一项具体技能"
+        },
+        {
+          "zh": "最短的时间",
+          "wrong": "the last time",
+          "correct": "the shortest possible time",
+          "note": "last time = 上次；「尽可能短」= as short as possible / in the shortest possible time"
+        },
+        {
+          "zh": "弄清楚",
+          "wrong": "make out of the world",
+          "correct": "find out",
+          "note": "find out 才是「查明、弄清楚」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-03",
+      "date": "2026-12-24",
+      "zh": "在掌握最少必要知识之后，马上开始行动，专注于改进。",
+      "wrong": "Then, when mastering the last and necessary knowledge, begin to take action and pay attention to improve.",
+      "correct": "Once you've mastered it, start acting right away and focus on improving.",
+      "points": [
+        "last and necessary → minimum necessary",
+        "pay attention to improve：此处 to 是介词，后面必须接动名词 improving",
+        "「马上」漏译",
+        "「专注于改进」= focus on improving，比 pay attention to 更贴"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "语法"
+      ],
+      "words": [
+        {
+          "zh": "最少",
+          "wrong": "last",
+          "correct": "minimum",
+          "note": "last 是「最后」，minimum 是「最少」"
+        },
+        {
+          "zh": "马上",
+          "wrong": "（漏译）",
+          "correct": "right away / immediately",
+          "note": "原文有「马上」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-04",
+      "date": "2026-12-24",
+      "zh": "除此之外，没有其他东西存在，尤其是别人的看法。",
+      "wrong": "Besides, nothing is exciting except for others sensing.",
+      "correct": "Beyond that, there is nothing else — especially not what other people think.",
+      "points": [
+        "「存在」= exist；exciting 是「令人兴奋的」，意思完全跑掉",
+        "「别人的看法」= what other people think；sensing 是「感知」"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "存在",
+          "wrong": "exciting",
+          "correct": "exist / be there",
+          "note": "exist = 存在；exciting = 令人兴奋的"
+        },
+        {
+          "zh": "看法",
+          "wrong": "sensing",
+          "correct": "opinion / what someone thinks",
+          "note": "sense 是感知、感觉到，不是看法"
+        },
+        {
+          "zh": "尤其是",
+          "wrong": "except for",
+          "correct": "especially",
+          "note": "except for = 除了…之外（排除）；especially = 尤其是（递进强调）"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-05",
+      "date": "2026-12-24",
+      "zh": "要关注事实，不要关注别人的看法。",
+      "wrong": "In fact, based on the facts and tone, don't pay attention to what others think.",
+      "correct": "Focus on the facts, not on what other people think.",
+      "points": [
+        "「关注事实」= focus on the facts；in fact 是「事实上」，是副词短语不是动作",
+        "tone（语气/色调）原文没有，属脑补"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "事实（要关注）",
+          "wrong": "In fact",
+          "correct": "the facts",
+          "note": "in fact = 事实上；要当宾语用 the facts"
+        },
+        {
+          "zh": "关注",
+          "wrong": "pay attention to",
+          "correct": "focus on",
+          "note": "此处「关注」是「把注意力放在某事上」，focus on 更准"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-06",
+      "date": "2026-12-24",
+      "zh": "既然你知道自己的看法往往是不准确的，也是需要不断修正的，那你为什么要在意别人的看法呢？",
+      "wrong": "If you know your voice is unreal and needs to improve, why do you care about the impression of what others think?",
+      "correct": "Since you know your own views are often inaccurate and need constant revision, why do you care what other people think?",
+      "points": [
+        "「看法」= view / opinion；voice 是「声音、发言权」",
+        "「不准确」= inaccurate；unreal 是「不真实的」",
+        "「不断修正」= constant revision；improve 只说了「改进」",
+        "「既然」= since；if 是假设条件"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "看法、观点",
+          "wrong": "voice",
+          "correct": "view / opinion",
+          "note": "voice 是声音、发言权，不指观点本身"
+        },
+        {
+          "zh": "不准确",
+          "wrong": "unreal",
+          "correct": "inaccurate / not accurate",
+          "note": "unreal = 不真实的、不现实的"
+        },
+        {
+          "zh": "不断修正",
+          "wrong": "needs to improve",
+          "correct": "needs constant revision",
+          "note": "「不断」= constant / again and again"
+        },
+        {
+          "zh": "既然",
+          "wrong": "If",
+          "correct": "Since / Given that",
+          "note": "if 是假设，since 是已知事实"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-07",
+      "date": "2026-12-24",
+      "zh": "他们的看法和你一样，往往并不准确。",
+      "wrong": "Their thinking and comments are only useful when you pay attention to the time.",
+      "correct": "Their views, like yours, are usually inaccurate too.",
+      "points": [
+        "整句翻错：原意是「他们的看法和你一样不准确」，不是「只在你注意时间时才有用」"
+      ],
+      "tags": [
+        "单词没掌握好"
+      ],
+      "words": [
+        {
+          "zh": "和你一样",
+          "wrong": "when you pay attention to the time",
+          "correct": "like yours",
+          "note": "「和…一样」= like / the same as，不是时间状语从句"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-08",
+      "date": "2026-12-24",
+      "zh": "当你专注的时候，时间会飞速流逝，所以专注事实上是尽快度过这个笨拙过程的核心方法。",
+      "wrong": "Therefore, paying attention is actually in accord with spending time on the process.",
+      "correct": "When you're focused, time flies. So focus is in fact the core way to get through this awkward phase as quickly as possible.",
+      "points": [
+        "「专注」= focus / being focused；paying attention 是「注意」",
+        "「时间会飞速流逝」整句漏译",
+        "in accord with = 与…一致，不是「是…的核心方法」",
+        "「尽快」「笨拙」都漏了"
+      ],
+      "tags": [
+        "单词没掌握好",
+        "用词/拼写"
+      ],
+      "words": [
+        {
+          "zh": "专注",
+          "wrong": "paying attention",
+          "correct": "focus / being focused",
+          "note": "pay attention = 注意；focus = 专注、全神贯注"
+        },
+        {
+          "zh": "是…的核心方法",
+          "wrong": "in accord with",
+          "correct": "the core way to",
+          "note": "in accord with = 与…一致"
+        },
+        {
+          "zh": "笨拙",
+          "wrong": "（漏译）",
+          "correct": "awkward / clumsy",
+          "note": "原文有「笨拙过程」"
+        },
+        {
+          "zh": "尽快",
+          "wrong": "（漏译）",
+          "correct": "as quickly as possible",
+          "note": "原文有「尽快」"
         }
       ]
     }
