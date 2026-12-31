@@ -56,7 +56,7 @@
 | `tags` | 错误类别 |
 | `words` | 未掌握的词：想说的意思 / 用错的 / 该用的 / 说明 |
 
-`data/user-state.json` 是我自己的复习进度（哪条到了第几轮、下次哪天），页面靠它算「今日要复习」。**你要用的话删掉这个文件就行**，页面会自动当成全新开始。
+`data/user-state.json` 是早期留下的进度快照（页面仍会读取并并入）。现在的进度自动同步到作者搭的 Cloudflare 同步端点（见下方「进度同步」），**你要用的话删掉这个文件和 `assets/js/sync.js` 引用就行**，页面会自动当成全新开始。
 
 ## 怎么用
 
@@ -64,14 +64,14 @@
 2. **取数据做自己的卡片**：`curl` 上面那个 JSON，按 `words` 字段转成 Anki / 墨墨 / 自定义卡片。
 3. **拿来对照**：如果你也在练口述，可以 fork 一份，把 `items` 清空，用同样的结构记自己的。
 4. **CSV**：`exports/errors.csv` 一条一行，含 `points` 与 `words` 两个长文本列。
-5. **进度同步（可选）**：页面上的「同步到云端」会把复习进度写回 GitHub 仓库的 `data/user-state.json`。令牌只存在你自己的浏览器里，不会进网页代码；令牌过期或第一次用时，点「令牌设置」重新填一个（Fine-grained token，仓库选你自己的 fork，权限给 Contents: Read and write）。填好以后每次复习完 3 秒自动同步。
+5. **进度同步（自动，不用管）**：每次打开页面自动拉取云端进度合并，每次复习完 2.5 秒自动写回，不用登录、不用填令牌；断网时先存本机，下次打开自动补传。存储用的是作者搭的 Cloudflare 同步端点（`https://english-speech-sync.pages.dev/api/state`，KV 存一份 JSON）。fork 自己用：把 `assets/js/sync.js` 的 `SYNC_URL` 换成你的端点，或删掉这个文件与对应 `<script>` 即纯本地。页面上的「立即同步」按钮只在你想手动催一次时用。
 
 ## 目录
 
 ```
 index.html            在线复习页（看中文→自己说→点开答案，按 1/3/7/16/35/60 天间隔）
 assets/js/lib.js      存储 / 评分 / 抽屉等公共层
-assets/js/repo.js     复习进度同步到 GitHub（可选，需自己填令牌）
+assets/js/sync.js     复习进度自动同步（Cloudflare 同步端点，无需令牌）
 data/errors.json      错句本原始数据（本仓库的核心）
 data/user-state.json  我的复习进度（可删）
 exports/errors.csv    表格版
