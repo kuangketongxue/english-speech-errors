@@ -1,0 +1,7 @@
+name = "english-speech-sync"
+compatibility_date = "2026-12-31"
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "SYNC_KV"
+id = "145d8ebaa5904c6d97980c6b932d9bc0"

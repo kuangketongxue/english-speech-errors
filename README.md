@@ -72,6 +72,7 @@
 index.html            在线复习页（看中文→自己说→点开答案，按 1/3/7/16/35/60 天间隔）
 assets/js/lib.js      存储 / 评分 / 抽屉等公共层
 assets/js/sync.js     复习进度自动同步（Cloudflare 同步端点，无需令牌）
+sync-worker/          同步端点源码（Cloudflare Pages Function + KV，页面自动同步用）
 data/errors.json      错句本原始数据（本仓库的核心）
 data/user-state.json  我的复习进度（可删）
 exports/errors.csv    表格版
