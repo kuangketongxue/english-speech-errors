@@ -93,6 +93,18 @@ a:hover{text-decoration:underline}
 .syncbtn:hover:not(:disabled){border-color:var(--accent-line);color:var(--accent)}
 .syncbtn:disabled{opacity:.5;cursor:default}
 .syncmsg{color:var(--ink-3);font-size:12px}
+.token-panel{
+  margin:12px 0 0;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;
+  background:var(--paper);font-size:12.5px;color:var(--ink-2);max-width:540px}
+.token-panel[hidden]{display:none}
+.token-panel label{display:block;margin:0 0 6px;font-size:12px;color:var(--ink-3)}
+.token-panel input[type="password"]{
+  width:100%;padding:8px 10px;border:1px solid var(--rule-2);border-radius:7px;
+  background:var(--sunk);color:var(--ink);font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;margin-bottom:8px}
+.token-panel .ck{display:flex;align-items:center;gap:6px;margin:0 0 10px;color:var(--ink-2);font-size:12px;cursor:pointer}
+.token-panel .token-actions{display:flex;gap:8px;flex-wrap:wrap}
+.token-tip{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
+.state.is-due em{color:var(--accent)}
 
 /* ── 过滤：分段式，不做圆角药丸 ── */
 .bar{display:flex;gap:2px;flex-wrap:wrap;margin:22px 0 20px;
@@ -207,7 +219,18 @@ a:hover{text-decoration:underline}
 
   <div class="syncrow">
     <button id="syncBtn" class="syncbtn" type="button">同步到云端</button>
+    <button id="tokenBtn" class="syncbtn" type="button">令牌设置</button>
     <span id="syncMsg" class="syncmsg"></span>
+  </div>
+  <div id="tokenPanel" class="token-panel" hidden>
+    <label for="tokenInput">GitHub 令牌（只给本仓库 contents 读写权限）</label>
+    <input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_… 或 ghp_…">
+    <label class="ck"><input id="tokenRemember" type="checkbox" checked> 记住令牌（保存在这个浏览器里）</label>
+    <div class="token-actions">
+      <button id="tokenSave" class="syncbtn" type="button">保存并验证</button>
+      <button id="tokenClear" class="syncbtn" type="button">清除令牌</button>
+    </div>
+    <p class="token-tip">令牌只保存在你的浏览器里，不会出现在网页代码或仓库里。生成方式：GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens，仓库只选 kuangketongxue/english-speech-errors，权限给 Contents: Read and write。</p>
   </div>
 
   <div class="bar" id="bar">
@@ -236,7 +259,39 @@ a:hover{text-decoration:underline}
   function pad(n){ return n<10?'0'+n:''+n; }
   function addDays(s,n){ var d=new Date(s+'T00:00:00'); d.setDate(d.getDate()+n);
     return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
-  function rec(it){ return store[it.id] || (store[it.id] = {stage:0, due:addDays(it.date,1), right:0, wrong:0, at:Date.now()}); }
+  /* 只有真复习过的记录才算数：默认壳（stage/right/wrong 全 0）不落库、不参与同步合并。
+     旧版 rec() 会把每条默认壳写进 store 并带 at=Date.now()，同步时「at 新者赢」会把云端真实进度覆盖成 0。 */
+  function isReal(r){ return !!r && ((Number(r.stage)||0) > 0 || (Number(r.right)||0) > 0 || (Number(r.wrong)||0) > 0); }
+  function sortStore(){
+    var changed = false;
+    Object.keys(store).forEach(function(id){
+      if (!isReal(store[id])) { delete store[id]; changed = true; }
+    });
+    if (changed) save();
+  }
+  function blank(it){ return {stage:0, due:addDays(it.date,1), right:0, wrong:0, at:0}; }
+  function rec(it){ return isReal(store[it.id]) ? store[it.id] : blank(it); }
+  function recForWrite(it){ if (!isReal(store[it.id])) store[it.id] = blank(it); return store[it.id]; }
+  function refreshFromStore(){ store = load(); sortStore(); }
+  function stronger(a, b){
+    var aa = Number(a && a.at)||0, bb = Number(b && b.at)||0;
+    if (aa !== bb) return aa > bb;
+    var as = Number(a && a.stage)||0, bs = Number(b && b.stage)||0;
+    if (as !== bs) return as > bs;
+    return (Number(a && a.right)||0) + (Number(a && a.wrong)||0) >= (Number(b && b.right)||0) + (Number(b && b.wrong)||0);
+  }
+  function dayDiff(a, b){ return Math.round((new Date(b+'T00:00:00') - new Date(a+'T00:00:00'))/86400000); }
+  function dueLabel(s){
+    var d = dayDiff(s.due, today());
+    if (d > 0) return '已逾期 ' + d + ' 天';
+    if (d === 0) return '今日到期';
+    return '下次 ' + s.due;
+  }
+  function stageLabel(s){
+    var st = Number(s.stage)||0;
+    return st >= GAPS.length ? '已通关' : '第 ' + (st + 1) + ' 阶';
+  }
+  sortStore();
 
   function dueList(){ return items.filter(function(it){ return rec(it).due <= today(); }); }
   function weakList(){ return items.filter(function(it){ return rec(it).stage < 3; }); }
@@ -249,6 +304,15 @@ a:hover{text-decoration:underline}
   }
   function tagCls(t){ return /没掌握|语法|句法|句子骨架|漏译/.test(t) ? ' t-weak' : ''; }
 
+  function updateStat(){
+    var dueN = dueList().length;
+    var mastered = items.filter(function(it){ return rec(it).stage>=3; }).length;
+    document.getElementById('stat').innerHTML =
+      '<span>共 <b>'+items.length+'</b> 句</span>'+
+      '<span class="s-accent">今日要复习 <b>'+dueN+'</b></span>'+
+      '<span class="s-good">已掌握 <b>'+mastered+'</b></span>';
+  }
+
   function render(){
     var list = document.getElementById('list');
     var show = items.slice();
@@ -258,13 +322,7 @@ a:hover{text-decoration:underline}
     if (filter==='speech') show = items.filter(function(it){ return (it.tags||[]).indexOf('原著阅读')<0; });
     if (filter==='reading') show = items.filter(function(it){ return (it.tags||[]).indexOf('原著阅读')>=0; });
     show.sort(function(a,b){ return a.date<b.date?1:-1; });
-
-    var dueN = dueList().length;
-    var mastered = items.filter(function(it){ return rec(it).stage>=3; }).length;
-    document.getElementById('stat').innerHTML =
-      '<span>共 <b>'+items.length+'</b> 句</span>'+
-      '<span class="s-accent">今日要复习 <b>'+dueN+'</b></span>'+
-      '<span class="s-good">已掌握 <b>'+mastered+'</b></span>';
+    updateStat();
 
     if (!show.length){
       list.innerHTML = '<div class="empty"><b>这一类现在是空的</b>切到「全部」看看，或者等下一批错句进来。</div>';
@@ -285,7 +343,7 @@ a:hover{text-decoration:underline}
 
       return '<div class="item" data-id="'+it.id+'">'+
         '<div class="meta"><span class="date">'+it.date+'</span>'+tags+
-          '<span class="state">'+dots(s.stage)+'<em>第 '+(s.stage+1)+' 阶 · 下次 '+s.due+'</em></span></div>'+
+          '<span class="state'+(s.due < today() ? ' is-due' : '')+'">'+dots(s.stage)+'<em>'+stageLabel(s)+' · '+dueLabel(s)+'</em></span></div>'+
         '<div class="zh">'+esc(it.zh)+'</div>'+
         (it.wrong ? '<p class="mine"><i>'+((it.tags||[]).indexOf('原著阅读')>=0 ? '你当时翻的' : '你当时说的')+'</i>'+esc(it.wrong)+'</p>' : '')+
         '<button class="reveal-btn" type="button">显示正确英文</button>'+
@@ -306,12 +364,12 @@ a:hover{text-decoration:underline}
       ans.classList.add('on'); card.classList.add('revealed'); e.target.style.display='none'; return;
     }
     if (e.target.classList.contains('ok') || e.target.classList.contains('no')){
-      var s = rec(it);
+      var s = recForWrite(it);
       if (e.target.classList.contains('ok')){ s.right++; s.stage=Math.min(s.stage+1, GAPS.length);
         s.due = addDays(today(), GAPS[Math.min(s.stage, GAPS.length-1)]); }
       else { s.wrong++; s.stage=Math.max(0, s.stage-1); s.due = addDays(today(), 1); }
       s.at = Date.now();
-      save(); render(); return;
+      save(); render(); scheduleAutoSync(); return;
     }
   });
 
@@ -348,29 +406,87 @@ a:hover{text-decoration:underline}
     }
   })();
 
+  function setSyncMsg(t){ document.getElementById('syncMsg').textContent = t || ''; }
+
   function mergeRemote(){
     return fetch('data/user-state.json', {cache:'no-store'}).then(function(r){
       if (!r.ok) return null; return r.json();
     }).then(function(d){
       if (!d || !d.errors) return;
+      var changed = false;
       Object.keys(d.errors).forEach(function(id){
         var r = d.errors[id], l = store[id];
-        if (!l || Number(r.at||0) > Number(l.at||0)) store[id] = r;
+        if (!isReal(r)) return;               /* 远端默认壳不算数 */
+        if (!isReal(l) || stronger(r, l)) { store[id] = r; changed = true; }
       });
-      save();
+      if (changed) save();
     }).catch(function(){});
   }
 
-  document.getElementById('syncBtn').addEventListener('click', function(){
-    var msg = document.getElementById('syncMsg');
-    if (!window.CR || !CR.repo) { msg.textContent = '同步组件未加载'; return; }
-    msg.textContent = '同步中…';
+  /* 复习后 3 秒自动同步（有令牌时），不用每次手动点 */
+  var autoTimer = null;
+  function scheduleAutoSync(){
+    if (!window.CR || !CR.repo || !CR.repo.getToken || !CR.repo.getToken()) return;
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(function(){
+      CR.repo.sync({quiet:true}).then(function(r){
+        refreshFromStore(); updateStat();
+        setSyncMsg(r && r.ok ? '已自动同步到云端' : ((r && r.error) || '同步失败'));
+      }).catch(function(){});
+    }, 3000);
+  }
+
+  function doSync(btn, silent){
+    if (!window.CR || !CR.repo) { setSyncMsg('同步组件未加载'); return; }
+    if (!CR.repo.getToken()) { openTokenPanel(); setSyncMsg('还没填令牌，先贴一个 GitHub 令牌'); return; }
+    if (btn) btn.disabled = true;
+    setSyncMsg('同步中…');
+    CR.repo.sync({quiet: !!silent}).then(function(r){
+      if (r && r.ok) {
+        setSyncMsg('已同步：' + r.count + ' 评分 · ' + r.progress + ' 进度 · ' + r.errors + ' 错句');
+      } else {
+        var err = (r && r.error) || '同步失败';
+        setSyncMsg(err);
+        if (/令牌|权限|找不到仓库/.test(err)) openTokenPanel();
+      }
+      refreshFromStore();
+      if (btn) btn.disabled = false;
+      render();
+    }).catch(function(e){ setSyncMsg('同步失败：' + e); if (btn) btn.disabled = false; });
+  }
+
+  document.getElementById('syncBtn').addEventListener('click', function(){ doSync(this, false); });
+
+  /* 令牌设置面板：令牌过期/第一次用，都在这里重新贴 */
+  var tokenPanel = document.getElementById('tokenPanel');
+  var tokenInput = document.getElementById('tokenInput');
+  function openTokenPanel(){
+    if (!tokenPanel) return;
+    tokenPanel.hidden = false;
+    try { tokenInput.focus(); } catch(e){}
+  }
+  document.getElementById('tokenBtn').addEventListener('click', function(){
+    tokenPanel.hidden = !tokenPanel.hidden;
+    if (!tokenPanel.hidden) { try { tokenInput.focus(); } catch(e){} }
+  });
+  document.getElementById('tokenSave').addEventListener('click', function(){
+    var v = tokenInput.value.trim();
+    if (!v) { setSyncMsg('请先粘贴令牌'); return; }
+    setSyncMsg('验证令牌中…');
     var btn = this; btn.disabled = true;
-    CR.repo.sync().then(function(r){
-      msg.textContent = r.ok ? ('已同步：' + r.count + ' 评分 · ' + r.progress + ' 进度 · ' + r.errors + ' 错句')
-                             : (r.error || '同步失败');
-      btn.disabled = false; render();
-    }).catch(function(e){ msg.textContent = '同步失败：' + e; btn.disabled = false; });
+    CR.repo.verify(v).then(function(ok){
+      btn.disabled = false;
+      if (!ok || !ok.ok) { setSyncMsg((ok && ok.error) || '令牌无效'); return; }
+      CR.repo.setToken(v, document.getElementById('tokenRemember').checked);
+      tokenInput.value = '';
+      tokenPanel.hidden = true;
+      setSyncMsg('已连接 @' + ok.login + '，正在同步…');
+      doSync(null, true);
+    }).catch(function(e){ btn.disabled = false; setSyncMsg('验证失败：' + e); });
+  });
+  document.getElementById('tokenClear').addEventListener('click', function(){
+    CR.repo.clearToken(); tokenInput.value = '';
+    setSyncMsg('已清除本机保存的令牌');
   });
 
   fetch('data/errors.json', {cache:'no-store'}).then(function(r){ return r.json(); })

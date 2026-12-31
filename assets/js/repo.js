@@ -133,13 +133,27 @@ CR.repo = (function () {
       if (pick && typeof pick.p !== 'undefined') prog[d] = { p: Number(pick.p) || 0, at: Number(pick.at) || 0 };
     });
 
-    // 错句本：{id: {stage,due,right,wrong,at}}，逐条比 at
+    // 错句本：{id: {stage,due,right,wrong,at}}，逐条比 at；都没有 at（旧数据）时比阶段与复习次数，
+    // 空壳（stage/right/wrong 全 0 且没有 at 的默认记录）不参与合并，避免把真实进度覆盖成 0
     const le = CR.get(CR.K.errors, {});
     const re = remote.errors || {};
     const errs = {};
+    const real = function (r) {
+      return !!r && ((Number(r.stage) || 0) > 0 || (Number(r.right) || 0) > 0 || (Number(r.wrong) || 0) > 0);
+    };
+    const stronger = function (a, b) {
+      const aa = Number(a.at || 0), ba = Number(b.at || 0);
+      if (aa !== ba) return aa > ba ? a : b;
+      const as = Number(a.stage || 0), bs = Number(b.stage || 0);
+      if (as !== bs) return as > bs ? a : b;
+      const ac = Number(a.right || 0) + Number(a.wrong || 0);
+      const bc = Number(b.right || 0) + Number(b.wrong || 0);
+      return ac >= bc ? a : b;
+    };
     new Set(Object.keys(le).concat(Object.keys(re))).forEach(function (id) {
       const a = le[id] || {}, b = re[id] || {};
-      const pick = Number(a.at || 0) >= Number(b.at || 0) ? a : b;
+      if (!real(a) && !real(b)) return;
+      const pick = !real(a) ? b : (!real(b) ? a : stronger(a, b));
       if (pick && Object.keys(pick).length) errs[id] = pick;
     });
 

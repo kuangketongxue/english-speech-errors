@@ -64,6 +64,7 @@
 2. **取数据做自己的卡片**：`curl` 上面那个 JSON，按 `words` 字段转成 Anki / 墨墨 / 自定义卡片。
 3. **拿来对照**：如果你也在练口述，可以 fork 一份，把 `items` 清空，用同样的结构记自己的。
 4. **CSV**：`exports/errors.csv` 一条一行，含 `points` 与 `words` 两个长文本列。
+5. **进度同步（可选）**：页面上的「同步到云端」会把复习进度写回 GitHub 仓库的 `data/user-state.json`。令牌只存在你自己的浏览器里，不会进网页代码；令牌过期或第一次用时，点「令牌设置」重新填一个（Fine-grained token，仓库选你自己的 fork，权限给 Contents: Read and write）。填好以后每次复习完 3 秒自动同步。
 
 ## 目录
 
